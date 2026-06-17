@@ -40,7 +40,7 @@ Take a look at what is currently implemented and what is coming next!
 
 Select a topic to start building:
 * 🔹 **[Skill Datakeys](Core:-Skill-Datakeys)**: Learn JSON conditional logic and comparators.
-* 🔹 **[Combat Mechanics](Core:-Combat-Mechanics)**: Implement Passives, Charged Attacks, and Camera Zoom fixes.
+* 🔹 **[Weapons Type Datapack](Core:-Combat-Mechanics)**: Implement Passives and Camera Zoom.
 * 🔹 **[Visuals & Custom Models](Visuals:-Trails,-Models-&-Overlays)**: Configure Trails, Models, and Overlays per Combat Style.
 * 🔹 **[ShaderFX System](Advanced:-ShaderFX)**: Run post-processing effects natively from datapacks.
 * 🔹 **[Skill Builder Extensions](Advanced:-Skill-Builder-Extensions)**: Register Custom Weapon Categories and Guard animations.
