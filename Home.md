@@ -38,11 +38,23 @@ Take a look at what is currently implemented and what is coming next!
 ## 📖 Wiki Navigation
 
 Select a topic to start building:
-* 🔹 **[Skill Datakeys](Core:-Skill-Datakeys)**: Learn JSON conditional logic and comparators.
-* 🔹 **[Weapons Type Datapack](Core:-Combat-Mechanics)**: Implement Passives and Camera Zoom.
-* 🔹 **[Visuals & Custom Models](Visuals:-Trails,-Models-&-Overlays)**: Configure Trails, Models, and Overlays per Combat Style.
-* 🔹 **[ShaderFX System](Advanced:-ShaderFX)**: Run post-processing effects natively from datapacks.
-* 🔹 **[Skill Builder Extensions](Advanced:-Skill-Builder-Extensions)**: Register Custom Weapon Categories and Guard animations.
-* 🔹 **[Innate Skills & Addons](Advanced:-Innate-Skills-&-Third-Party)**: Create custom data-driven abilities and execution moves.
+## 📖 Wiki Navigation
 
-💡 *Pro-Tip:* When naming your custom JSON files, we highly recommend following this standard format: `yourname_function_complement.json`.
+- [00. For Data-Driven Folders](00.-For-Data-Driven-Folders)
+- [01. Skill Datakeys & Styles](01.-Skill-Datakeys-&-Styles)
+- [02. Passive Skills](02.-Passive-Skills)
+- [03. Zoom Types](03.-Zoom-Types)
+- [04. Charged Attacks](04.-Charged-Attacks)
+- [05. Advanced Swing Trails](05.-Advanced-Swing-Trails)
+- [06. Weapon Models per Style](06.-Weapon-Models-per-Style)
+- [07-1. Add Icon to Skill Category](07-1.-Add-Icon-to-Skill-Category)
+- [07-2. Add Category to Passive Skills](07-2.-Add-Category-to-Passive-Skills)
+- [07-3. Add Category to Guard Skills](07-3.-Add-Category-to-Guard-Skills)
+- [08. Shader Effects](08.-Shader-Effects)
+- [09. Weapon Categories](09.-Weapon-Categories)
+- [10. Overlays per Style](10.-Overlays-per-Style)
+- [11-1. Simple Innate Skills](11-1.-Simple-Innate-Skills)
+- [11-2. Holdable Innate Skills](11-2.-Holdable-Innate-Skills)
+- [11-3. Conditional Innate Skills](11-3.-Conditional-Innate-Skills)
+- [[TPC] Combat Evolution](TPC-Combat-Evolution)
+- [[TPC] Weapons of Miracle](TPC-Weapons-of-Miracle)
