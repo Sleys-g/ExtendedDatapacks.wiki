@@ -3,7 +3,7 @@ Inject custom weapon categories into existing Epic Fight Passive Skills.
 ---
 ## 📁 File Locations & Loading Methods
 
-Depending on whether you want users to be able to modify categories locally or bundle them inside your mod/resource pack, choose one of the following paths:
+Depending on whether you want users to be able to modify categories locally or bundle them inside your mod pack, choose one of the following paths:
 
 ## ⚙️ Option A: Local Config Folder
 Use this path if you want the setup to be easily accessible/editable by servers or pack devs.
