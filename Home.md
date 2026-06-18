@@ -55,7 +55,7 @@ Select a topic to start building:
 ### Combat Systems
 - [04. Charged Attacks](04.-Charged-Attacks)
 
-### Skill Builder
+### Skill Builder Adder
 - [07-1. Add Icon to Skill Category](07-1.-Add-Icon-to-Skill-Category)
 - [07-2. Add Category to Passive Skills](07-2.-Add-Category-to-Passive-Skills)
 - [07-3. Add Category to Guard Skills](07-3.-Add-Category-to-Guard-Skills)
