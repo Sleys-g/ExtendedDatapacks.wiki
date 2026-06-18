@@ -39,21 +39,31 @@ Take a look at what is currently implemented and what is coming next!
 
 Select a topic to start building:
 
+### Core
 - [00. For Data-Driven Folders](00.-For-Data-Driven-Folders)
 - [01. Skill Datakeys & Styles](01.-Skill-Datakeys-&-Styles)
 - [02. Passive Skills](02.-Passive-Skills)
+- [09. Weapon Categories](09.-Weapon-Categories)
+
+### Visual Systems
 - [03. Zoom Types](03.-Zoom-Types)
-- [04. Charged Attacks](04.-Charged-Attacks)
 - [05. Advanced Swing Trails](05.-Advanced-Swing-Trails)
-- [06. Weapon Models per Style](06.-Weapon-Models-per-Style)
+- [08. Shader Effects](08.-Shader-Effects)
+- [10. Overlays per Style](10.-Overlays-per-Style)
+
+### Combat Systems
+- [04. Charged Attacks](04.-Charged-Attacks)
+
+### Skill Builder
 - [07-1. Add Icon to Skill Category](07-1.-Add-Icon-to-Skill-Category)
 - [07-2. Add Category to Passive Skills](07-2.-Add-Category-to-Passive-Skills)
 - [07-3. Add Category to Guard Skills](07-3.-Add-Category-to-Guard-Skills)
-- [08. Shader Effects](08.-Shader-Effects)
-- [09. Weapon Categories](09.-Weapon-Categories)
-- [10. Overlays per Style](10.-Overlays-per-Style)
+
+### Innate Skill Builder
 - [11-1. Simple Innate Skills](11-1.-Simple-Innate-Skills)
 - [11-2. Holdable Innate Skills](11-2.-Holdable-Innate-Skills)
 - [11-3. Conditional Innate Skills](11-3.-Conditional-Innate-Skills)
+
+### Third-Party Compatibility
 - [[TPC] Combat Evolution](TPC-Combat-Evolution)
 - [[TPC] Weapons of Miracle](TPC-Weapons-of-Miracle)
