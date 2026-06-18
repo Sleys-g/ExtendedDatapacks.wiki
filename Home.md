@@ -47,6 +47,7 @@ Select a topic to start building:
 
 ### Visual Systems
 - [03. Zoom Types](03.-Zoom-Types)
+- [06. Weapon Models per Style](06.-Weapon-Models-per-Style)
 - [05. Advanced Swing Trails](05.-Advanced-Swing-Trails)
 - [08. Shader Effects](08.-Shader-Effects)
 - [10. Overlays per Style](10.-Overlays-per-Style)
