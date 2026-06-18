@@ -2,13 +2,13 @@ Inject custom weapon categories into existing Epic Fight Passive Skills.
 
 ---
 
-### 📁 Path
+## 📁 Path
 * Config Folder: `.minecraft/config/epicfight_edp/skill_builder/passive_skills/*.json`
 * In-Jar Folder: `./data_driven/<mod_id>/skill_builder/passive_skills/*.json`
 
 ---
 
-### 📄 JSON Structure & Schema
+## 📄 JSON Structure & Schema
 ```json
 {
   "skill_builder": [
@@ -24,7 +24,7 @@ Inject custom weapon categories into existing Epic Fight Passive Skills.
 }
 ```
 
-### 📋 Parameters & Field Definitions
+## 📋 Parameters & Field Definitions
 
 | Field | Type | Description |
 | :--- | :--- | :--- |
