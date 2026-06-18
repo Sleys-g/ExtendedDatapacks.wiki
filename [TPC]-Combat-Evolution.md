@@ -7,27 +7,17 @@ Execution animations can be registered for either a weapon category or a specifi
 
 ---
 
-## File Locations
+## ⚙️ Option A: Local Config Folder
+Use this path if you want the setup to be easily accessible/editable by servers or pack devs.
+* **Path:** `.minecraft/config/epicfight_edp/third_party/combat_evolution/execution/*.json`
 
-### Local Configuration
-
-**Path**
-
-```text
-config/epicfight_edp/third_party/combat_evolution/execution/*.json
-```
-
-### Bundled Data-Driven Resources
-
-**Path**
-
-```text
-data_driven/<mod_id>/third_party/combat_evolution/execution/*.json
-```
+## 📦 Option B: In-Jar (Bundled Data-Driven)
+Use this path to ship categories natively pre-configured inside your mod jar file or data-driven setup.
+* **Path:** `data_driven/<mod_id>/third_party/combat_evolution/execution/*.json`
 
 ---
 
-## Properties
+📋 ## Properties
 
 | Property | Type | Description |
 |-----------|------|-------------|
@@ -44,7 +34,7 @@ data_driven/<mod_id>/third_party/combat_evolution/execution/*.json
 
 ---
 
-## Category-Based Example
+## 📄 JSON Structure & Schema | Category-Based
 
 ```json
 {
@@ -65,7 +55,7 @@ data_driven/<mod_id>/third_party/combat_evolution/execution/*.json
 
 ---
 
-## Item-Based Example
+## 📄 JSON Structure & Schema | Item-Based Example
 
 ```json
 {
@@ -83,12 +73,3 @@ data_driven/<mod_id>/third_party/combat_evolution/execution/*.json
   "totalTick": 35
 }
 ```
-
----
-
-## Validation Rules
-
-- Use either `category` or `item`.
-- Do not define both fields in the same file.
-- `style` must match a valid Combat Evolution combat style.
-- Animation identifiers must reference registered animations.
