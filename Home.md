@@ -2,7 +2,7 @@
 
 **Extended Datapacks** is a extension for **Epic Fight Mod**. It empowers datapack, resourcepack & registry (Data-Driven) for creators to implement advanced combat mechanics, custom visual effects, and intricate logic systems via JSON configurations.
 
-**Information valid only for version v2.2!
+**Information valid only for version v2.2!**
 
 ---
 
