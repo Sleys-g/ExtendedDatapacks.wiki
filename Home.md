@@ -10,7 +10,7 @@ To use this mod, ensure you have the following dependencies installed:
 
 | Dependency | Versions Compatibility | Notes |
 | :--- | :--- | :--- |
-| **Epic Fight Mod** | Required (All versions) | * |
+| **Epic Fight Mod** | Required (All versions) |  |
 | **Lazy Utilities** | Required **(Pre v2.0)** | Legacy helper library. |
 | **SL Library / SLM** | Required **(Post v2.0)** | Modern integration split (Epic Fight & Shaders modules). |
 | **Weapons Of Miracle** | Optional | Unlocks Passive Skills & Innate Skills Utilities. |
