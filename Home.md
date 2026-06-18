@@ -38,7 +38,6 @@ Take a look at what is currently implemented and what is coming next!
 ## 📖 Wiki Navigation
 
 Select a topic to start building:
-## 📖 Wiki Navigation
 
 - [00. For Data-Driven Folders](00.-For-Data-Driven-Folders)
 - [01. Skill Datakeys & Styles](01.-Skill-Datakeys-&-Styles)
