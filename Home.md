@@ -26,7 +26,6 @@ Take a look at what is currently implemented and what is coming next!
 - [x] **Combat Evolution Executions** (1.20.1 Integration)
 - [ ] **Rework for Item & Shader Config v2.2** ⚙️ *In Progress*
   - [x] Centralized Item Configuration 🛠️
-  - [ ] Sealed Records for Shader config (Easier integration!) ❌
   - [ ] New Filters: CRT, Glow, Bi-Color Overlay, Colored Impact Frame & Sharpen ❌
 
 - [ ] **Future Ideas** 💡
