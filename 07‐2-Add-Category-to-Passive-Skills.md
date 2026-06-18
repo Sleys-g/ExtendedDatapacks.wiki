@@ -1,10 +1,17 @@
 Inject custom weapon categories into existing Epic Fight Passive Skills.
 
 ---
+## 📁 File Locations & Loading Methods
 
-## 📁 Path
-* Config Folder: `.minecraft/config/epicfight_edp/skill_builder/passive_skills/*.json`
-* In-Jar Folder: `./data_driven/<mod_id>/skill_builder/passive_skills/*.json`
+Depending on whether you want users to be able to modify categories locally or bundle them inside your mod/resource pack, choose one of the following paths:
+
+## ⚙️ Option A: Local Config Folder
+Use this path if you want the setup to be easily accessible/editable by servers or pack devs.
+* **Path:** `.minecraft/config/epicfight_edp/skill_builder/passive_skills/*.json`
+
+## 📦 Option B: In-Jar (Bundled Data-Driven)
+Use this path to ship categories natively pre-configured inside your mod jar file or data-driven setup.
+* **Path:** `./data_driven/<mod_id>/skill_builder/passive_skills/*.json`
 
 ---
 
