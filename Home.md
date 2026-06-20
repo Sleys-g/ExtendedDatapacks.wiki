@@ -27,13 +27,22 @@ Take a look at what is currently implemented and what is coming next!
 - [x] **Innate Skills v2.1** (Simple, Conditional, and Holdable via JSON)
 - [x] **Combat Evolution Executions** (1.20.1 Integration)
 - [ ] **Rework for Item & Shader Config v2.2** ⚙️ *In Progress*
-  - [x] Centralized Item Configuration 🛠️
-  - [ ] New Filters: CRT, Glow, Bi-Color Overlay, Colored Impact Frame & Sharpen ❌
+  - [x] Centralized Item Configuration & QoL Systems Rework 🛠️
+    - [x] Reworked & QoL Models Per Style System ✔️
+    - [x] Reworked & QoL Advanced Swing Trails ✔️
+    - [x] Reworked & QoL Shader Packets ✔️
+    - [ ] Reworked & QoL Overlays 🛠️
+    - [ ] Reworked & QoL Item Configuration ❌
+    - [ ] Reworked & QoL TPC - WoM ❌
+  - [x] Sealed Records for Sheaders ✔️
+  - [x] New Filters: CRT, Glow, Bi-Color Overlay, Colored Impact Frame & Sharpen ✔️
 
 - [ ] **Future Ideas** 💡
   - [ ] Time Innate Skills & Conditional Holdable Innate Skills
   - [ ] Camera Packet on Animations (1.20.1)
   - [ ] Skill Books (Dodge / Guard / General)
+
+**It was primarily developed for NeoForge 1.21.1, then ported to Forge. Current progress is only available in version 1.21.1!**
 
 ---
 
