@@ -60,7 +60,8 @@ Select a topic to start building:
 - [03. Zoom Types](03.-Zoom-Types)
 - [06. Weapon Models per Style](06.-Weapon-Models-per-Style)
 - [05. Advanced Swing Trails](05.-Advanced-Swing-Trails)
-- [08. Shader Effects](08.-Shader-Effects)
+- [08-1. Shader Effects I](08‐1.-Shader-Effects-I)
+- [08-2. Shader Effects II](08‐2.-Shader-Effects-II)
 - [10. Overlays per Style](10.-Overlays-per-Style)
 
 ### ⚔️ Combat Systems
