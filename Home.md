@@ -62,7 +62,7 @@ Select a topic to start building:
 - [05. Advanced Swing Trails](05.-Advanced-Swing-Trails)
 - [08-1. Shader Effects I](08‐1.-Shader-Effects-I)
 - [08-2. Shader Effects II](08‐2.-Shader-Effects-II)
-- [10. Overlays per Style](10.-Overlays-per-Style)
+- [10. Overlays Effects](10.-Overlay-Effects)
 
 ### ⚔️ Combat Systems
 - [04. Charged Attacks](04.-Charged-Attacks)
