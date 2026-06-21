@@ -32,8 +32,8 @@ Take a look at what is currently implemented and what is coming next!
     - [x] Reworked & QoL Advanced Swing Trails ✔️
     - [x] Reworked & QoL Shader Packets ✔️
     - [ ] Reworked & QoL Overlays ✔️
-    - [ ] Reworked & QoL Item Configuration 🛠️
-    - [ ] Reworked & QoL TPC - WoM ❌
+    - [ ] Reworked & QoL Item Configuration ✔️
+    - [ ] Reworked & QoL TPC - WoM 🛠️
   - [x] Sealed Records for Sheaders ✔️
   - [x] New Filters: CRT, Glow, Bi-Color Overlay, Colored Impact Frame & Sharpen ✔️
 
