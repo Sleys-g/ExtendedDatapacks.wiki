@@ -98,7 +98,7 @@ Topic | Difficulty
 [11-3. Conditional Innate Skills](11-3.-Conditional-Innate-Skills) | 🔴 Hard
 
 ## ⚙️ Third-Party
-A hand with things somewhat distant...
+One hand, with those things that lie far from us...
 
 Topic | Difficulty
 -- | --
