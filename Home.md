@@ -47,7 +47,6 @@ Take a look at what is currently implemented and what is coming next!
 ---
 
 ## 📖 Wiki Navigation
-_May you find what you desire..._
 
 Table of contents, grouped by functions and usefulness of each topic per tab, in addition to a standard indication of difficulty.
 
@@ -65,7 +64,7 @@ Topic | Difficulty
 [12. Item Properties](https://github.com/Sleys-g/ExtendedDatapacks/wiki/12.-Item-Properties) | 🟢 Easy
 
 ## 👁️ Visuals 
-_Open your eyes and see!_
+_Open ye your eyes and see!_
 
 Everything related to visual presentation: weapon models, swing trails, shader effects, overlays, and camera behavior. These systems focus on appearance without directly changing gameplay mechanics.
 
@@ -79,7 +78,7 @@ Topic | Difficulty
 [10. Overlays Effects](https://github.com/Sleys-g/ExtendedDatapacks/wiki/10.-Overlay-Effects) | 🔴 Hard
 
 ## ⚔️ Combat
-_May new strength be found in your hands!_
+_Whatsoever thy hand findeth to do, do it with thy might_
 
 Gameplay-oriented mechanics that affect how weapons in combat, such as charged attacks and other offensive systems (stamina cost per hit, attack speed, etc).
 
