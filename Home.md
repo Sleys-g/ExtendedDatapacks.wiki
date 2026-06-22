@@ -49,6 +49,8 @@ Take a look at what is currently implemented and what is coming next!
 ## 📖 Wiki Navigation
 _May you find what you desire..._
 
+Table of contents, grouped by functions and usefulness of each topic per tab, in addition to a standard indication of difficulty.
+
 ## 🧰 Core 
 _Where journey begins_
 
