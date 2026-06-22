@@ -106,7 +106,7 @@ Topic | Difficulty
 [11-3. Conditional Innate Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/11%E2%80%903.-Conditional-Innate-Skills) | 🔴 Hard
 
 ## ⚙️ Third-Party
-_One hand, with those things that lie far from us..._
+_A hand for those things that lie far from us..._
 
 Compatibility guides and integrations for external mods. These pages explain how to connect and extend third-party.
 
