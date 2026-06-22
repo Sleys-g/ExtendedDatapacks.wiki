@@ -1,4 +1,4 @@
-# Welcome to the Extended Datapacks (EDP) Wiki! ⚔️
+# Welcome to the Epic Fight - Extended Datapacks (EDP) Wiki! ⚔️
 
 **Extended Datapacks** is a extension for **Epic Fight Mod**. It empowers datapack, resourcepack & registry (Data-Driven) for creators to implement combat mechanics, custom visual effects, and logic systems via JSON configurations.
 
