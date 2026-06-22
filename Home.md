@@ -46,38 +46,28 @@ Take a look at what is currently implemented and what is coming next!
 
 ---
 
-## 📖 Wiki Navigation
+### 📖 Wiki Navigation
+Select a topic to start building!
 
-Select a topic to start building:
-
-### 🧰 Core
-- [00. For Data-Driven Folders](00.-For-Data-Driven-Folders)
-- [01. Skill Datakeys & Styles](01.-Skill-Datakeys-&-Styles)
-- [02. Passive Skills](02.-Passive-Skills)
-- [09. Weapon Categories](09.-Weapon-Categories)
-- [12. Item Properties](12.-Item-Properties)
-
-### 👁️ Visual Systems
-- [03. Zoom Types](03.-Zoom-Types)
-- [06. Weapon Models per Style](06.-Weapon-Models-per-Style)
-- [05. Advanced Swing Trails](05.-Advanced-Swing-Trails)
-- [08-1. Shader Effects I](08‐1.-Shader-Effects-I)
-- [08-2. Shader Effects II](08‐2.-Shader-Effects-II)
-- [10. Overlays Effects](10.-Overlay-Effects)
-
-### ⚔️ Combat Systems
-- [04. Charged Attacks](04.-Charged-Attacks)
-
-### 🗝️ Skill Builder Adder
-- [07-1. Add Icon to Skill Category](07-1.-Add-Icon-to-Skill-Category)
-- [07-2. Add Category to Passive Skills](07-2.-Add-Category-to-Passive-Skills)
-- [07-3. Add Category to Guard Skills](07-3.-Add-Category-to-Guard-Skills)
-
-### 🛠️ Innate Skill Builder
-- [11-1. Simple Innate Skills](11-1.-Simple-Innate-Skills)
-- [11-2. Holdable Innate Skills](11-2.-Holdable-Innate-Skills)
-- [11-3. Conditional Innate Skills](11-3.-Conditional-Innate-Skills)
-
-### ⚙️ Third-Party Compatibility
-- [[TPC] Combat Evolution](TPC-Combat-Evolution)
-- [[TPC] Weapons of Miracle](TPC-Weapons-of-Miracle)
+Topic | Category | Difficulty
+-- | -- | --
+[00. For Data-Driven Folders](00.-For-Data-Driven-Folders) | 🧰 Core | 🟡 Medium
+[01. Skill Datakeys & Styles](01.-Skill-Datakeys-&-Styles) | 🧰 Core | 🟡 Medium
+[02. Passive Skills](02.-Passive-Skills) | 🧰 Core | 🟢 Easy
+[09. Weapon Categories](09.-Weapon-Categories) | 🧰 Core | 🟢 Easy
+[12. Item Properties](12.-Item-Properties) | 🧰 Core | 🟢 Easy
+[03. Zoom Types](03.-Zoom-Types) | 👁️ Visuals | 🟢 Easy
+[06. Weapon Models per Style](06.-Weapon-Models-per-Style) | 👁️ Visuals | 🟢 Easy
+[05. Advanced Swing Trails](05.-Advanced-Swing-Trails) | 👁️ Visuals | 🟡 Medium
+[08-1. Shader Effects I](08‐1.-Shader-Effects-I) | 👁️ Visuals | 🔴 Hard
+[08-2. Shader Effects II](08‐2.-Shader-Effects-II) | 👁️ Visuals | 🔴 Hard
+[10. Overlays Effects](10.-Overlay-Effects) | 👁️ Visuals | 🟡 Medium
+[04. Charged Attacks](04.-Charged-Attacks) | ⚔️ Combat | 🟡 Medium
+[07-1. Add Icon to Skill Category](07-1.-Add-Icon-to-Skill-Category) | 🗝️ Skill Builder | 🟢 Easy
+[07-2. Add Category to Passive Skills](07-2.-Add-Category-to-Passive-Skills) | 🗝️ Skill Builder | 🟢 Easy
+[07-3. Add Category to Guard Skills](07-3.-Add-Category-to-Guard-Skills) | 🗝️ Skill Builder | 🔴 Hard
+[11-1. Simple Innate Skills](11-1.-Simple-Innate-Skills) | 🛠️ Innate Builder | 🟡 Medium
+[11-2. Holdable Innate Skills](11-2.-Holdable-Innate-Skills) | 🛠️ Innate Builder | 🔴 Hard
+[11-3. Conditional Innate Skills](11-3.-Conditional-Innate-Skills) | 🛠️ Innate Builder | 🔴 Hard
+[[TPC] Combat Evolution](TPC-Combat-Evolution) | ⚙️ Third-Party | 🟡 Medium
+[[TPC] Weapons of Miracle](TPC-Weapons-of-Miracle) | ⚙️ Third-Party | 🟢 Easy
