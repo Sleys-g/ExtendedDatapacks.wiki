@@ -103,6 +103,7 @@ Topic | Difficulty
 [11-1. Simple Innate Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/11%E2%80%901.-Simple-Innate-Skills) | 🟡 Medium
 [11-2. Holdable Innate Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/11%E2%80%902.-Holdable-Innate-Skills) | 🔴 Hard
 [11-3. Conditional Innate Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/11%E2%80%903.-Conditional-Innate-Skills) | 🔴 Hard
+[11-4. Stacks Conditional Innate Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/11%E2%80%904.-Stacks-Conditional-Innate-Skills) | 🔴 Hard
 
 ## ⚙️ Third-Party
 _A hand for those things that lie far from us..._
