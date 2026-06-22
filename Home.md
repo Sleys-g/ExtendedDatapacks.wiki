@@ -70,7 +70,7 @@ Topic | Difficulty
 [05. Advanced Swing Trails](05.-Advanced-Swing-Trails) | 🟡 Medium
 [08-1. Shader Effects I](08‐1.-Shader-Effects-I) | 🔴 Hard
 [08-2. Shader Effects II](08‐2.-Shader-Effects-II) | 🔴 Hard
-[10. Overlays Effects](10.-Overlay-Effects) | 🟡 Medium
+[10. Overlays Effects](10.-Overlay-Effects) | 🔴 Medium
 
 ## ⚔️ Visuals 
 New ways of fighting, with their advantages and disadvantages.
