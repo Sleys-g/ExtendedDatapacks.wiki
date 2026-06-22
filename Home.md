@@ -96,7 +96,7 @@ Topic | Difficulty
 [07-3. Add Category to Guard Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/07%E2%80%903.-Add-Category-to-Guard-Skills) | 🔴 Hard
 
 ## 🛠️ Innate Builder
-Create, clone, and customize innate skills from existing animations. From simple activation skills to advanced conditional and holdable abilities; or the same, but with your own animations!
+Create, clone, and customize innate skills from existing animations. From simple activation skills to advanced conditional and holdable abilities!
 
 Topic | Difficulty
 -- | --
