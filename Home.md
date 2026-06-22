@@ -2,7 +2,7 @@
 
 **Extended Datapacks** is a extension for **Epic Fight Mod**. It empowers datapack, resourcepack & registry (Data-Driven) for creators to implement combat mechanics, custom visual effects, and logic systems via JSON configurations.
 
-**Information valid only for version v2.2!**
+**Information valid only for version v2.2 o or higher!**
 
 ---
 
@@ -24,23 +24,34 @@ To use this mod, ensure you have the following dependencies installed:
 
 Take a look at what is currently implemented and what is coming next!
 
-- [x] **Innate Skills v2.1** (Simple, Conditional, and Holdable via JSON)
-- [x] **Combat Evolution Executions** (1.20.1 Integration)
-- [ ] **Rework for Systems & Shader II v2.2** ⚙️ *_In Progress for Forge | Completed for NeoForge_*
-  - [x] Centralized Item Configuration & QoL Systems Rework 🛠️
+- [x] **Rework for Systems & Shader II v2.2** ✔️
+  - [x] Centralized Item Configuration & QoL Systems Rework ✔️
     - [x] Reworked & QoL Models Per Style System ✔️
     - [x] Reworked & QoL Advanced Swing Trails ✔️
     - [x] Reworked & QoL Shader Packets ✔️
     - [x] Reworked & QoL Overlays ✔️
     - [x] Reworked & QoL Item Configuration ✔️
-    - [ ] Reworked & QoL TPC - WoM 🛠️
+    - [ ] Reworked & QoL TPC - WoM 🛠️ (Only 1.20.1)
   - [x] Sealed Records for Sheaders ✔️
   - [x] New Filters: CRT, Glow, Bi-Color Overlay, Colored Impact Frame & Sharpen ✔️
+  - [x] Steacks Conditional Innate Skills ✔️ (v2.2.1)
 
-- [ ] **Future Ideas** 💡
-  - [ ] Time Innate Skills & Conditional Holdable Innate Skills
-  - [ ] Camera Packet on Animations (1.20.1)
-  - [ ] Skill Books (Dodge / Guard / General)
+- [ ] **🔑 Backporting to Forge 1.20.1** 🛠️
+
+## 🔭 Next Updates
+Update | Priority
+-- | --
+**Advanced Animations Registry v2.3** | 🔺 High
+**Innate Skills II - Payloads v2.4**  | 🔶 Mid
+
+## 💡 **Future Ideas** 
+
+Update | Probability
+-- | --
+Time Innate Skills & Conditional Holdable Innate Skills | 🔶 Mid
+Camera Packet on Animations (1.20.1) | 🔻 Low 
+Skill Books (Dodge / Guard / General) | 🔻 Low
+
 
 **The main version is NeoForge; once version 1.21.1 is complete, the features are backported to Forge 1.20.1!**
 
