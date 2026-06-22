@@ -52,6 +52,8 @@ _May you find what you desire..._
 ## 🧰 Core 
 It allows you to change small things, however, it's probably what you'll use most.
 
+Contains the systems you'll use most often: styles, skill data, item properties, weapon categories, and the core data-driven mechanics that define how content behaves.
+
 Topic | Difficulty
 -- | --
 [00. For Data-Driven Folders](00.-For-Data-Driven-Folders) | 🟡 Medium
@@ -61,7 +63,9 @@ Topic | Difficulty
 [12. Item Properties](12.-Item-Properties) | 🟢 Easy
 
 ## 👁️ Visuals 
-It allows things to be more cinematic than they already are.
+_Open your eyes and see!_
+
+Everything related to visual presentation: weapon models, swing trails, shader effects, overlays, and camera behavior. These systems focus on appearance without directly changing gameplay mechanics.
 
 Topic | Difficulty
 -- | --
@@ -73,14 +77,16 @@ Topic | Difficulty
 [10. Overlays Effects](10.-Overlay-Effects) | 🔴 Hard
 
 ## ⚔️ Visuals 
-May new strength be found in your hands!
+_May new strength be found in your hands!_
+
+Gameplay-oriented mechanics that affect how weapons in combat, such as charged attacks and other offensive systems (stamina cost per hit, attack speed, etc).
 
 Topic | Difficulty
 -- | --
 [04. Charged Attacks](04.-Charged-Attacks) | 🟡 Medium
 
 ## 🗝️ Skill Builder
-Easily make multiple categories compatible with multiple skills.
+It allows you to modify the current skills system, allowing you to add categories to them, whether passive or guards.
 
 Topic | Difficulty
 -- | --
@@ -89,7 +95,7 @@ Topic | Difficulty
 [07-3. Add Category to Guard Skills](07-3.-Add-Category-to-Guard-Skills) | 🔴 Hard
 
 ## 🛠️ Innate Builder
-Allows you to clone exciting animations to use as skills, preserving their properties; or create new animations to assign and register as innate skills.
+Create, clone, and customize innate skills from existing animations. From simple activation skills to advanced conditional and holdable abilities; or the same, but with your own animations!
 
 Topic | Difficulty
 -- | --
@@ -98,7 +104,9 @@ Topic | Difficulty
 [11-3. Conditional Innate Skills](11-3.-Conditional-Innate-Skills) | 🔴 Hard
 
 ## ⚙️ Third-Party
-One hand, with those things that lie far from us...
+_One hand, with those things that lie far from us..._
+
+Compatibility guides and integrations for external mods. These pages explain how to connect and extend third-party.
 
 Topic | Difficulty
 -- | --
