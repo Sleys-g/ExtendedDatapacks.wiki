@@ -55,6 +55,7 @@ Select a topic to start building:
 - [01. Skill Datakeys & Styles](01.-Skill-Datakeys-&-Styles)
 - [02. Passive Skills](02.-Passive-Skills)
 - [09. Weapon Categories](09.-Weapon-Categories)
+- [12. Item Properties](12.-Item-Properties)
 
 ### 👁️ Visual Systems
 - [03. Zoom Types](03.-Zoom-Types)
