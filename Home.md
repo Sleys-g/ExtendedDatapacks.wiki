@@ -42,7 +42,7 @@ Take a look at what is currently implemented and what is coming next!
   - [ ] Camera Packet on Animations (1.20.1)
   - [ ] Skill Books (Dodge / Guard / General)
 
-**It was primarily developed for NeoForge 1.21.1, then ported to Forge. Current progress is only available in version 1.21.1!**
+**The main version is NeoForge; once version 1.21.1 is complete, the features are backported to Forge 1.20.1!**
 
 ---
 
