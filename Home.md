@@ -46,28 +46,61 @@ Take a look at what is currently implemented and what is coming next!
 
 ---
 
-### 📖 Wiki Navigation
+## 📖 Wiki Navigation
 Select a topic to start building!
 
-Topic | Category | Difficulty
--- | -- | --
-[00. For Data-Driven Folders](00.-For-Data-Driven-Folders) | 🧰 Core | 🟡 Medium
-[01. Skill Datakeys & Styles](01.-Skill-Datakeys-&-Styles) | 🧰 Core | 🟡 Medium
-[02. Passive Skills](02.-Passive-Skills) | 🧰 Core | 🟢 Easy
-[09. Weapon Categories](09.-Weapon-Categories) | 🧰 Core | 🟢 Easy
-[12. Item Properties](12.-Item-Properties) | 🧰 Core | 🟢 Easy
-[03. Zoom Types](03.-Zoom-Types) | 👁️ Visuals | 🟢 Easy
-[06. Weapon Models per Style](06.-Weapon-Models-per-Style) | 👁️ Visuals | 🟢 Easy
-[05. Advanced Swing Trails](05.-Advanced-Swing-Trails) | 👁️ Visuals | 🟡 Medium
-[08-1. Shader Effects I](08‐1.-Shader-Effects-I) | 👁️ Visuals | 🔴 Hard
-[08-2. Shader Effects II](08‐2.-Shader-Effects-II) | 👁️ Visuals | 🔴 Hard
-[10. Overlays Effects](10.-Overlay-Effects) | 👁️ Visuals | 🟡 Medium
-[04. Charged Attacks](04.-Charged-Attacks) | ⚔️ Combat | 🟡 Medium
-[07-1. Add Icon to Skill Category](07-1.-Add-Icon-to-Skill-Category) | 🗝️ Skill Builder | 🟢 Easy
-[07-2. Add Category to Passive Skills](07-2.-Add-Category-to-Passive-Skills) | 🗝️ Skill Builder | 🟢 Easy
-[07-3. Add Category to Guard Skills](07-3.-Add-Category-to-Guard-Skills) | 🗝️ Skill Builder | 🔴 Hard
-[11-1. Simple Innate Skills](11-1.-Simple-Innate-Skills) | 🛠️ Innate Builder | 🟡 Medium
-[11-2. Holdable Innate Skills](11-2.-Holdable-Innate-Skills) | 🛠️ Innate Builder | 🔴 Hard
-[11-3. Conditional Innate Skills](11-3.-Conditional-Innate-Skills) | 🛠️ Innate Builder | 🔴 Hard
-[[TPC] Combat Evolution](TPC-Combat-Evolution) | ⚙️ Third-Party | 🟡 Medium
-[[TPC] Weapons of Miracle](TPC-Weapons-of-Miracle) | ⚙️ Third-Party | 🟢 Easy
+## 🧰 Core
+It allows you to change small things, however, it's probably what you'll use most.
+
+Topic | Difficulty
+-- | --
+[00. For Data-Driven Folders](00.-For-Data-Driven-Folders) | 🟡 Medium
+[01. Skill Datakeys & Styles](01.-Skill-Datakeys-&-Styles) | 🟡 Medium
+[02. Passive Skills](02.-Passive-Skills) | 🟢 Easy
+[09. Weapon Categories](09.-Weapon-Categories) | 🟢 Easy
+[12. Item Properties](12.-Item-Properties) | 🟢 Easy
+
+## 👁️ Visuals 
+Make your works a little sweeter, just don't make them cloying.
+
+Topic | Difficulty
+-- | --
+[03. Zoom Types](03.-Zoom-Types) | 🟢 Easy
+[06. Weapon Models per Style](06.-Weapon-Models-per-Style) | 🟢 Easy
+[05. Advanced Swing Trails](05.-Advanced-Swing-Trails) | 🟡 Medium
+[08-1. Shader Effects I](08‐1.-Shader-Effects-I) | 🔴 Hard
+[08-2. Shader Effects II](08‐2.-Shader-Effects-II) | 🔴 Hard
+[10. Overlays Effects](10.-Overlay-Effects) | 🟡 Medium
+
+## ⚔️ Visuals 
+New ways of fighting, with their advantages and disadvantages.
+
+Topic | Difficulty
+-- | --
+[04. Charged Attacks](04.-Charged-Attacks) | 🟡 Medium
+
+## 🗝️ Skill Builder
+Easily make multiple categories compatible with multiple skills.
+
+Topic | Difficulty
+-- | --
+[07-1. Add Icon to Skill Category](07-1.-Add-Icon-to-Skill-Category) | 🟢 Easy
+[07-2. Add Category to Passive Skills](07-2.-Add-Category-to-Passive-Skills) | 🟢 Easy
+[07-3. Add Category to Guard Skills](07-3.-Add-Category-to-Guard-Skills) | 🔴 Hard
+
+## 🛠️ Innate Builder
+Clone third-party animations to build upon or repurpose for your own abilities, or create your own animations and use them to create innate abilities.
+
+Topic | Difficulty
+-- | --
+[11-1. Simple Innate Skills](11-1.-Simple-Innate-Skills) | 🟡 Medium
+[11-2. Holdable Innate Skills](11-2.-Holdable-Innate-Skills) | 🔴 Hard
+[11-3. Conditional Innate Skills](11-3.-Conditional-Innate-Skills) | 🔴 Hard
+
+## ⚙️ Third-Party
+A hand with things somewhat distant...
+
+Topic | Difficulty
+-- | --
+[[TPC] Combat Evolution](TPC-Combat-Evolution) | 🟡 Medium
+[[TPC] Weapons of Miracle](TPC-Weapons-of-Miracle) | 🟢 Easy
