@@ -47,9 +47,9 @@ Take a look at what is currently implemented and what is coming next!
 ---
 
 ## 📖 Wiki Navigation
-Select a topic to start building!
+_May you find what you desire..._
 
-## 🧰 Core
+## 🧰 Core 
 It allows you to change small things, however, it's probably what you'll use most.
 
 Topic | Difficulty
@@ -61,19 +61,19 @@ Topic | Difficulty
 [12. Item Properties](12.-Item-Properties) | 🟢 Easy
 
 ## 👁️ Visuals 
-Make your works a little sweeter, just don't make them cloying.
+It allows things to be more cinematic than they already are.
 
 Topic | Difficulty
 -- | --
 [03. Zoom Types](03.-Zoom-Types) | 🟢 Easy
-[06. Weapon Models per Style](06.-Weapon-Models-per-Style) | 🟢 Easy
+[06. Weapon Models per Style](06.-Weapon-Models-per-Style) | 🟡 Medium
 [05. Advanced Swing Trails](05.-Advanced-Swing-Trails) | 🟡 Medium
 [08-1. Shader Effects I](08‐1.-Shader-Effects-I) | 🔴 Hard
 [08-2. Shader Effects II](08‐2.-Shader-Effects-II) | 🔴 Hard
-[10. Overlays Effects](10.-Overlay-Effects) | 🔴 Medium
+[10. Overlays Effects](10.-Overlay-Effects) | 🔴 Hard
 
 ## ⚔️ Visuals 
-New ways of fighting, with their advantages and disadvantages.
+May new strength be found in your hands!
 
 Topic | Difficulty
 -- | --
@@ -89,7 +89,7 @@ Topic | Difficulty
 [07-3. Add Category to Guard Skills](07-3.-Add-Category-to-Guard-Skills) | 🔴 Hard
 
 ## 🛠️ Innate Builder
-Clone third-party animations to build upon or repurpose for your own abilities, or create your own animations and use them to create innate abilities.
+Allows you to clone exciting animations to use as skills, preserving their properties; or create new animations to assign and register as innate skills.
 
 Topic | Difficulty
 -- | --
