@@ -26,7 +26,7 @@ Take a look at what is currently implemented and what is coming next!
 
 - [x] **Innate Skills v2.1** (Simple, Conditional, and Holdable via JSON)
 - [x] **Combat Evolution Executions** (1.20.1 Integration)
-- [ ] ** Rework for Systems & Shader II v2.2** ⚙️ *_In Progress for Forge | Completed for NeoForge_*
+- [ ] **Rework for Systems & Shader II v2.2** ⚙️ *_In Progress for Forge | Completed for NeoForge_*
   - [x] Centralized Item Configuration & QoL Systems Rework 🛠️
     - [x] Reworked & QoL Models Per Style System ✔️
     - [x] Reworked & QoL Advanced Swing Trails ✔️
