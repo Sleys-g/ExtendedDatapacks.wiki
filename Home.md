@@ -50,7 +50,7 @@ Take a look at what is currently implemented and what is coming next!
 _May you find what you desire..._
 
 ## 🧰 Core 
-It allows you to change small things, however, it's probably what you'll use most.
+_Where journey begins_
 
 Contains the systems you'll use most often: styles, skill data, item properties, weapon categories, and the core data-driven mechanics that define how content behaves.
 
