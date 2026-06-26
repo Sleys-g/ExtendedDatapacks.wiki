@@ -31,13 +31,12 @@ Take a look at what is currently implemented and what is coming next!
     - [x] Reworked & QoL Shader Packets ✔️
     - [x] Reworked & QoL Overlays ✔️
     - [x] Reworked & QoL Item Configuration ✔️
-    - [ ] Reworked & QoL TPC - WoM 🛠️ (Only 1.20.1)
+    - [x] Reworked & QoL TPC - WoM ✔️ (Only 1.20.1)
   - [x] Sealed Records for Sheaders ✔️
   - [x] New Filters: CRT, Glow, Bi-Color Overlay, Colored Impact Frame & Sharpen ✔️
   - [x] Steacks Conditional Innate Skills ✔️ (v2.2.1)
 
-- [X] **Backporting to Forge 1.20.1** ✔️
-    - [X] Reworked & QoL TPC - WoM ✔️ (Only 1.20.1)
+- [x] **Backporting to Forge 1.20.1** ✔️
 
 ## 🔭 Next Updates
 Update | Priority
