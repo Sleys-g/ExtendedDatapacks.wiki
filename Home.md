@@ -37,7 +37,7 @@ Take a look at what is currently implemented and what is coming next!
   - [x] Steacks Conditional Innate Skills ✔️ (v2.2.1)
 
 - [X] **Backporting to Forge 1.20.1** ✔️
-    - [ ] Reworked & QoL TPC - WoM 🛠️ (Only 1.20.1)
+    - [X] Reworked & QoL TPC - WoM ✔️ (Only 1.20.1)
 
 ## 🔭 Next Updates
 Update | Priority
