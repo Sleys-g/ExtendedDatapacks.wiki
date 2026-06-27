@@ -38,6 +38,10 @@ Take a look at what is currently implemented and what is coming next!
 
 - [x] **Backporting to Forge 1.20.1** ✔️
 
+Fixes Updates: v2.2.2
+- [x] **Delegating STC functions -> Corroutines** 🛠️​
+
+
 ## 🔭 Next Updates
 Update | Priority
 -- | --
