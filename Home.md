@@ -38,9 +38,12 @@ Take a look at what is currently implemented and what is coming next!
 
 - [x] **Backporting to Forge 1.20.1** ✔️
 
-Fixes Updates: v2.2.2
-- [x] **Delegating STC functions -> Corroutines** 🛠️​
+Fixes Updates: 
+v2.2.2
+- [x] **Delegating STC functions -> Corroutines** ✔️
 
+v2.2.3
+- [x] **Shaders execution system set aside for SLM: Shader 1.5+** ✔️
 
 ## 🔭 Next Updates
 Update | Priority
