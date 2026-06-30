@@ -98,8 +98,7 @@ Take a look at what is currently implemented and what is coming next!
   - [ ] Animation Events ❌
 
 > It was a productive day... I almost managed to implement everything in a single day!
-Unfortunately, this also introduced a new layer of complexity... but don't worry, it wasn't exactly easy for me either, hehe...
-Maybe the color of this new difficulty should be purple. "Insane" seems fitting... although, of course, it all depends on what you're trying to achieve.
+Unfortunately, this also introduced a new layer of complexity... but don't worry, it wasn't exactly easy for me either, hehe... Realistically, though, it's likely that not that many features will be used, so the difficulty will vary depending on what you're looking for, naturally being set to "easy" yupi!.
 
 ## 🔭 Next Updates
 Update | Priority
