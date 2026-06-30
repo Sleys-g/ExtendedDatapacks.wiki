@@ -25,26 +25,7 @@ To use this mod, ensure you have the following dependencies installed:
 Take a look at what is currently implemented and what is coming next!
 
 - [x] **Rework for Systems & Shader II v2.2** ✔️
-  - [x] Centralized Item Configuration & QoL Systems Rework ✔️
-    - [x] Reworked & QoL Models Per Style System ✔️
-    - [x] Reworked & QoL Advanced Swing Trails ✔️
-    - [x] Reworked & QoL Shader Packets ✔️
-    - [x] Reworked & QoL Overlays ✔️
-    - [x] Reworked & QoL Item Configuration ✔️
-    - [x] Reworked & QoL TPC - WoM ✔️ (Only 1.20.1)
-  - [x] Sealed Records for Sheaders ✔️
-  - [x] New Filters: CRT, Glow, Bi-Color Overlay, Colored Impact Frame & Sharpen ✔️
-  - [x] Steacks Conditional Innate Skills ✔️ (v2.2.1)
-
-- [x] **Backporting to Forge 1.20.1** ✔️
-
-Fixes Updates: v2.2.2
-- [x] **Delegating STC functions -> Corroutines** ✔️
-
-Fixes Updates: v2.2.3
-- [x] **Shaders execution system set aside for SLM: Shader 1.5+** ✔️
-
-
+ 
 - [x] **Advanced Animation JSON Registry v2.3** 🛠️
   - [x] Animation Accessor System ✔️
     - [x] Static Animations ✔️
