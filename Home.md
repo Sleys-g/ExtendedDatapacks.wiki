@@ -46,67 +46,79 @@ Fixes Updates: v2.2.3
 
 
 - [x] **Advanced Animation JSON Registry v2.3** 🛠️
-  - [x] Sealed Accessors Animations Type ✔️
-    - [x] Sealed Static Animations ✔️
-    - [x] Sealed Movement Animations ✔️
-    - [x] Sealed Combo Animations ✔️
-    - [x] Sealed Attack Animations ✔️
-    - [x] Sealed Dash Animations ✔️
-    - [x] Sealed Air Animations ✔️
-  - [x] Sealed Hierarchy Properties Type ✔️
-    - [x] Sealed Static Properties & Movement Properties ✔️
-      - [x] No Physic Property ✔️
-      - [x] Fixed Heat Rotation Property ✔️
-    - [x] Sealed Action Properties ✔️
-      - [x] [+ All Static Properties] ✔️
-      - [x] Stop Movement Property ✔️
-      - [x] Remove Delta MovementProperty ✔️
-      - [x] Move Vertical Property ✔️
-      - [x] Move On Link Property ✔️
-      - [x] Affect Speed Property ✔️
-      - [x] Cancelable Move Property ✔️
-      - [x] Is Death Animation Property ✔️
-      - [x] Reset Player Combo Counter Property ✔️
-      - [x] Sync Camera Property ✔️
-    - [x] Sealed Combo Properties, Attack Properties, Dash Properties & Air Properties ✔️
-      - [x] [+ All Static Properties, + All Action Properties] ✔️
-      - [x] Fixed Move Distance Property ✔️
-      - [x] Attack Speed Factor Property ✔️
-      - [x] Basis Attack Speed Property ✔️
-      - [x] Extra Colliders Property ✔️
-      - [x] reach Property ✔️
-  - [x] Per Phase Properties JSON Parametrization ✔️
-    - [x] Damage Properties  ✔️
-    - [x] Armor Negation Properties  ✔️
-    - [x] Impact Properties  ✔️
-    - [x] StunType Properties  ✔️
-    - [x] Sounds Impact Properties  ✔️
-    - [x] Hit Particles Properties  ✔️
-  - [x] Per Animation JSON Parametrization ✔️
-    - [x] Support Static ✔️
-    - [x] Support Movement ✔️
-    - [x] Support Attack ✔️
-    - [x] Support Action ✔️
-    - [x] Support Combo Attack ✔️
-    - [x] Support Dash Attack ✔️
-    - [x] Support AirSlash Attack ✔️
-  - [x] Armature & Joint resolution via lightweight enum-based lookup ✔️
-    - [x] Support Biped ✔️
-    - [x] Support Creeper ✔️
-    - [x] Support Enderman ✔️
-    - [x] Support Skeleton ✔️
-    - [x] Support Spider ✔️
-    - [x] Support Iron Golen ✔️
-    - [x] Support Ravager ✔️
-    - [x] Support Vex ✔️
-    - [x] Support Piling ✔️
-    - [x] Support Holgin ✔️
-    - [x] Support Dragon ✔️
-    - [x] Support Wither ✔️
-  - [x] Unified Accessor + Properties dispatch by type field ✔️
-  - [x] In-Jar/Datapack & Config Folder JSON tracking & registry integration with EF's animation builder ✔️
-  - [x] Event operations in animations ❌
+  - [x] Animation Accessor System ✔️
+    - [x] Static Animations ✔️
+    - [x] Movement Animations ✔️
+    - [x] Attack Animations ✔️
+    - [x] Combo Attack Animations ✔️
+    - [x] Dash Attack Animations ✔️
+    - [x] Air Attack Animations ✔️
 
+  - [x] Animation Property System ✔️
+    - [x] Static Animation Properties ✔️
+      - [x] No Physics ✔️
+      - [x] Fixed Head Rotation ✔️
+      - [ ] Play Speed Modifier ❌
+      - [ ] Elapse Time Modifier ❌
+    - [x] Action Animation Properties ✔️
+      - [x] Inherits Static Properties ✔️
+      - [x] Stop Movement ✔️
+      - [x] Remove Delta Movement ✔️
+      - [x] Move Vertically ✔️ 
+      - [x] Move During Link ✔️
+      - [x] Movement Speed-Based Distance ✔️
+      - [x] Cancellable Movement ✔️
+      - [x] Death Animation ✔️
+      - [x] Reset Combo Counter ✔️
+      - [x] Sync Camera ✔️
+    - [x] Attack Animation Properties ✔️
+      - [x] Inherits Action Properties ✔️
+      - [x] Fixed Move Distance ✔️ 
+      - [x] Attack Speed Factor ✔️
+      - [x] Base Attack Speed ✔️
+      - [x] Extra Colliders ✔️
+      - [x] Attack Reach ✔️
+
+  - [x] Phase Property System ✔️
+    - [x] Damage ✔️
+    - [x] Armor Negation ✔️
+    - [x] Impact ✔️
+    - [x] Stun Type ✔️
+    - [x] Impact Sound ✔️ 
+    - [x] Hit Particle ✔️
+
+  - [x] JSON Serialization ✔️
+    - [x] Unified Accessor & Property Dispatch ✔️
+    - [x] Type-Based Codec Resolution ✔️
+    - [x] Per-Animation Configuration ✔️
+    - [x] Per-Phase Configuration ✔️
+
+  - [x] Armature Support ✔️
+    - [x] Lightweight Enum-Based Armature Resolution ✔️
+    - [x] Biped ✔️
+    - [x] Creeper ✔️
+    - [x] Enderman ✔️
+    - [x] Skeleton ✔️
+    - [x] Spider ✔️
+    - [x] Iron Golem ✔️
+    - [x] Ravager ✔️
+    - [x] Vex ✔️
+    - [x] Piglin ✔️
+    - [x] Hoglin ✔️
+    - [x] Ender Dragon ✔️
+    - [x] Wither ✔️
+
+  - [x] Animation Registry Integration ✔️
+    - [x] In-JAR JSON Loading ✔️
+    - [x] Datapack JSON Loading ✔️
+    - [x] Config Folder JSON Loading ✔️
+    - [x] Epic Fight Animation Builder Integration ✔️
+
+  - [ ] Animation Events ❌
+
+> It was a productive day... I almost managed to implement everything in a single day!
+Unfortunately, this also introduced a new layer of complexity... but don't worry, it wasn't exactly easy for me either, hehe...
+Maybe the color of this new difficulty should be purple. "Insane" seems fitting... although, of course, it all depends on what you're trying to achieve.
 
 ## 🔭 Next Updates
 Update | Priority
