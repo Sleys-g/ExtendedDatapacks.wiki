@@ -45,11 +45,74 @@ Fixes Updates: v2.2.3
 - [x] **Shaders execution system set aside for SLM: Shader 1.5+** ✔️
 
 
+- [x] **Advanced Animation JSON Registry v2.3** 🛠️
+  - [x] Sealed Accessors Animations Type ✔️
+    - [x] Sealed Static Animations ✔️
+    - [x] Sealed Movement Animations ✔️
+    - [x] Sealed Combo Animations ✔️
+    - [x] Sealed Attack Animations ✔️
+    - [x] Sealed Dash Animations ✔️
+    - [x] Sealed Air Animations ✔️
+  - [x] Sealed Hierarchy Properties Type ✔️
+    - [x] Sealed Static Properties & Movement Properties ✔️
+      - [x] No Physic Property ✔️
+      - [x] Fixed Heat Rotation Property ✔️
+    - [x] Sealed Action Properties ✔️
+      - [x] [+ All Static Properties] ✔️
+      - [x] Stop Movement Property ✔️
+      - [x] Remove Delta MovementProperty ✔️
+      - [x] Move Vertical Property ✔️
+      - [x] Move On Link Property ✔️
+      - [x] Affect Speed Property ✔️
+      - [x] Cancelable Move Property ✔️
+      - [x] Is Death Animation Property ✔️
+      - [x] Reset Player Combo Counter Property ✔️
+      - [x] Sync Camera Property ✔️
+    - [x] Sealed Combo Properties, Attack Properties, Dash Properties & Air Properties ✔️
+      - [x] [+ All Static Properties, + All Action Properties] ✔️
+      - [x] Fixed Move Distance Property ✔️
+      - [x] Attack Speed Factor Property ✔️
+      - [x] Basis Attack Speed Property ✔️
+      - [x] Extra Colliders Property ✔️
+      - [x] reach Property ✔️
+  - [x] Per Phase Properties JSON Parametrization ✔️
+    - [x] Damage Properties  ✔️
+    - [x] Armor Negation Properties  ✔️
+    - [x] Impact Properties  ✔️
+    - [x] StunType Properties  ✔️
+    - [x] Sounds Impact Properties  ✔️
+    - [x] Hit Particles Properties  ✔️
+  - [x] Per Animation JSON Parametrization ✔️
+    - [x] Support Static ✔️
+    - [x] Support Movement ✔️
+    - [x] Support Attack ✔️
+    - [x] Support Action ✔️
+    - [x] Support Combo Attack ✔️
+    - [x] Support Dash Attack ✔️
+    - [x] Support AirSlash Attack ✔️
+  - [x] Armature & Joint resolution via lightweight enum-based lookup ✔️
+    - [x] Support Biped ✔️
+    - [x] Support Creeper ✔️
+    - [x] Support Enderman ✔️
+    - [x] Support Skeleton ✔️
+    - [x] Support Spider ✔️
+    - [x] Support Iron Golen ✔️
+    - [x] Support Ravager ✔️
+    - [x] Support Vex ✔️
+    - [x] Support Piling ✔️
+    - [x] Support Holgin ✔️
+    - [x] Support Dragon ✔️
+    - [x] Support Wither ✔️
+  - [x] Unified Accessor + Properties dispatch by type field ✔️
+  - [x] In-Jar/Datapack & Config Folder JSON tracking & registry integration with EF's animation builder ✔️
+  - [x] Event operations in animations ❌
+
+
 ## 🔭 Next Updates
 Update | Priority
 -- | --
-**Advanced Animations Registry v2.3** | 🔺 High
 **Innate Skills II - Payloads v2.4**  | 🔶 Mid
+**? v2.5**  | 🔶 Low
 
 ## 💡 **Future Ideas** 
 
