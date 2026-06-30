@@ -24,7 +24,7 @@ To use this mod, ensure you have the following dependencies installed:
 
 Take a look at what is currently implemented and what is coming next!
 
-- [x] **Rework for Systems & Shader II v2.2** ✔️
+- [x] **Rework for Systems & Shader II v2.2** ✔️ (Stable & Final v2.2.3)
  
 - [x] **Advanced Animation JSON Registry v2.3** 🛠️
   - [x] Animation Accessor System ✔️
