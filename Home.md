@@ -110,8 +110,8 @@ Update | Priority
 
 Update | Probability
 -- | --
-Time Innate Skills & Conditional Holdable Innate Skills | 🔶 Mid
-Camera Packet on Animations (1.20.1) | 🔻 Low 
+Time Innate Skills & Conditional Holdable Innate Skills | 🔻 Low 
+Camera Packet on Animations (1.20.1) | 🔶 Mid
 Skill Books (Dodge / Guard / General) | 🔻 Low
 
 
