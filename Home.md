@@ -105,9 +105,9 @@ Take a look at what is currently implemented and what is coming next!
   - [x] Animation Events ✔️
     - [x] In Time Events ✔️
     - [x] In Period Time Events ✔️
-    - [x] In Interval Time Events 🛠️
+    - [x] In Interval Time Events ✔️
  
- - [ ] Virtualization of Registry ❌
+ - [ ] Virtualization of Registry 🛠️
     - [ ] Virtualize existing animation ❌ 
     - [ ] Mutate properties of virtual animation. ❌
 
