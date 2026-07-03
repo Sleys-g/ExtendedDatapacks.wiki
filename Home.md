@@ -94,8 +94,6 @@ Take a look at what is currently implemented and what is coming next!
     - [x] Epic Fight Animation Builder Integration ✔️
 
   - [x] Animation Events ✔️
-    - [x] Add Mob Effect Event ✔️
-    - [x] Remove Mob Effect Event ✔️
     - [x] Command Payload Event ✔️
     - [x] Withe After Image Event ✔️
     - [x] Entity After Image Event ✔️
