@@ -107,10 +107,6 @@ Take a look at what is currently implemented and what is coming next!
     - [x] In Period Time Events ✔️
     - [x] In Interval Time Events ✔️
  
- - [ ] Virtualization of Registry 🛠️
-    - [ ] Virtualize existing animation ❌ 
-    - [ ] Mutate properties of virtual animation. ❌
-
 
 > It was a productive day... I almost managed to implement everything in a single day!
 Unfortunately, this also introduced a new layer of complexity... but don't worry, it wasn't exactly easy for me either, hehe... Realistically, though, it's likely that not that many features will be used, so the difficulty will vary depending on what you're looking for, naturally being set to "easy" yupi!.
