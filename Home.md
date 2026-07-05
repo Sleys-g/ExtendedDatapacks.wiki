@@ -105,8 +105,14 @@ Take a look at what is currently implemented and what is coming next!
     - [x] In Period Time Events ✔️
     - [x] In Interval Time Events ✔️
  
+  - [x] Animations Groups ✔️
   - [x] Virtualize Animations ✔️
-    - [x] Virtualization Groups ✔️
+    - [x] Modify/Add Attack Phase Properties ✔️ (Only Attack Group) 
+    - [x] Modify properties ✔️
+    - [x] Adding events ✔️
+
+  - [x] Modify Animations ✔️
+    - [x] Modify/Add Attack Phase Properties ✔️ (Only Attack Group) 
     - [x] Modify properties ✔️
     - [x] Adding events ✔️
 
