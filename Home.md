@@ -99,6 +99,7 @@ Take a look at what is currently implemented and what is coming next!
     - [x] Entity After Image Event ✔️
     - [x] Fracture Ground Event ✔️
     - [x] Play Animation Event ✔️
+    - [x] Camera Transition Event ✔️
 
   - [x] Animation Events ✔️
     - [x] In Time Events ✔️
