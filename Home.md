@@ -118,7 +118,7 @@ Take a look at what is currently implemented and what is coming next!
 
   - [x] Playback Speed Modifier ✔️
 
-> Finally, most of the features have been added; you could say the update is ready for both NeoForge and Forge; it just needs a little more testing...
+> Finally, most of the features have been added; I'd say the update is ready for both NeoForge and Forge; it just needs a little more testing...
 
 ## 🔭 Next Updates
 Update | Priority
