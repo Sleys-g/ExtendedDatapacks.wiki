@@ -28,7 +28,7 @@ Take a look at what is currently implemented and what is coming next!
 
 - [x] **Innate Skills II - Payloads v2.4** ❌
 
-> Major updates/content releases will be temporarily paused; minor fixes will be prioritized. The update pool is mostly complete. Once "Innate Skills II & Payloads" is finished, updates will be frozen until all systems are moved to DFU.
+> Major updates/content releases will be temporarily paused; minor fixes will be prioritized. The update pool is mostly complete. Once "Innate Skills II & Payloads" is finished, updates will be frozen.
 
 ## 🔭 Next Updates
 Update | Priority
