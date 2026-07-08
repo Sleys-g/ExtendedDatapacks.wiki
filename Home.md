@@ -23,111 +23,18 @@ To use this mod, ensure you have the following dependencies installed:
 ## 🧭 Project Roadmap
 
 Take a look at what is currently implemented and what is coming next!
-
-- [x] **Rework for Systems & Shader II v2.2** ✔️ (Stable & Final v2.2.3)
  
 - [x] **Advanced Animation JSON Registry v2.3** ✔️
-  - [x] Animation Accessor System ✔️
-    - [x] Static Animations ✔️
-    - [x] Movement Animations ✔️
-    - [x] Attack Animations ✔️
-    - [x] Combo Attack Animations ✔️
-    - [x] Dash Attack Animations ✔️
-    - [x] Air Attack Animations ✔️
 
-  - [x] Animation Property System ✔️
-    - [x] Static Animation Properties ✔️
-      - [x] No Physics ✔️
-      - [x] Fixed Head Rotation ✔️
-    - [x] Action Animation Properties ✔️
-      - [x] Inherits Static Properties ✔️
-      - [x] Stop Movement ✔️
-      - [x] Remove Delta Movement ✔️
-      - [x] Move Vertically ✔️ 
-      - [x] Move During Link ✔️
-      - [x] Movement Speed-Based Distance ✔️
-      - [x] Cancellable Movement ✔️
-      - [x] Death Animation ✔️
-      - [x] Reset Combo Counter ✔️
-      - [x] Sync Camera ✔️
-    - [x] Attack Animation Properties ✔️
-      - [x] Inherits Action Properties ✔️
-      - [x] Fixed Move Distance ✔️ 
-      - [x] Attack Speed Factor ✔️
-      - [x] Base Attack Speed ✔️
-      - [x] Extra Colliders ✔️
-      - [x] Attack Reach ✔️
+- [x] **Innate Skills II - Payloads v2.4** ❌
 
-  - [x] Phase Property System ✔️
-    - [x] Damage ✔️
-    - [x] Armor Negation ✔️
-    - [x] Impact ✔️
-    - [x] Stun Type ✔️
-    - [x] Impact Sound ✔️ 
-    - [x] Hit Particle ✔️
-
-  - [x] JSON Serialization ✔️
-    - [x] Unified Accessor & Property Dispatch ✔️
-    - [x] Type-Based Codec Resolution ✔️
-    - [x] Per-Animation Configuration ✔️
-    - [x] Per-Phase Configuration ✔️
-
-  - [x] Armature Support ✔️
-    - [x] Lightweight Enum-Based Armature Resolution ✔️
-    - [x] Biped ✔️
-    - [x] Creeper ✔️
-    - [x] Enderman ✔️
-    - [x] Skeleton ✔️
-    - [x] Spider ✔️
-    - [x] Iron Golem ✔️
-    - [x] Ravager ✔️
-    - [x] Vex ✔️
-    - [x] Piglin ✔️
-    - [x] Hoglin ✔️
-    - [x] Ender Dragon ✔️
-    - [x] Wither ✔️
-
-  - [x] Animation Registry Integration ✔️
-    - [x] In-JAR JSON Loading ✔️
-    - [x] Datapack JSON Loading ✔️
-    - [x] Config Folder JSON Loading ✔️
-    - [x] Epic Fight Animation Builder Integration ✔️
-
-  - [x] Animation Events ✔️
-    - [x] Command Payload Event ✔️
-    - [x] Withe After Image Event ✔️
-    - [x] Entity After Image Event ✔️
-    - [x] Fracture Ground Event ✔️
-    - [x] Play Animation Event ✔️
-    - [x] Camera Transition Event ✔️
-
-  - [x] Animation Events ✔️
-    - [x] In Time Events ✔️
-    - [x] In Period Time Events ✔️
-    - [x] In Interval Time Events ✔️
- 
-  - [x] Animations Groups ✔️
-  - [x] Virtualize Animations ✔️
-    - [x] Modify/Add Attack Phase Properties ✔️ (Only Attack Group) 
-    - [x] Modify properties ✔️
-    - [x] Adding events ✔️
-
-  - [x] Modify Animations ✔️
-    - [x] Modify/Add Attack Phase Properties ✔️ (Only Attack Group) 
-    - [x] Modify properties ✔️
-    - [x] Adding events ✔️
-
-  - [x] Playback Speed Modifier ✔️
-
-- [x] Ported to Forge 1.20.1 ✔️
-
-> Finally, most of the features have been added; I'd say the update is ready for both NeoForge and Forge; it just needs a little more testing...
+> Major updates/content releases will be temporarily paused; minor fixes will be prioritized. The update pool is mostly complete. Once "Innate Skills II & Payloads" is finished, updates will be frozen until all systems are moved to DFU.
 
 ## 🔭 Next Updates
 Update | Priority
 -- | --
-**Innate Skills II - Payloads v2.4**  | 🔶 Mid
-**? v2.5**  | 🔶 Low
+?  | 🔻 Low
+?  | 🔻 Low
 
 ## 💡 **Future Ideas** 
 
