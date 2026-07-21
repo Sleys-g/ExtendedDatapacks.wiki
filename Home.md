@@ -20,35 +20,6 @@ To use this mod, ensure you have the following dependencies installed:
 
 ---
 
-## 🧭 Project Roadmap
-
-Take a look at what is currently implemented and what is coming next!
- 
-- [x] **Advanced Animation JSON Registry v2.3** ✔️
-
-- [x] **Innate Skills II - Payloads v2.4** ❌
-
-> Major updates/content releases will be temporarily paused; minor fixes will be prioritized. The update pool is mostly complete. Once "Innate Skills II & Payloads" is finished, updates will be frozen.
-
-## 🔭 Next Updates
-Update | Priority
--- | --
-?  | 🔻 Low
-?  | 🔻 Low
-
-## 💡 **Future Ideas** 
-
-Update | Probability
--- | --
-Time Innate Skills & Conditional Holdable Innate Skills | 🔻 Low 
-Camera Packet on Animations (1.20.1) | 🔶 Mid
-Skill Books (Dodge / Guard / General) | 🔻 Low
-
-
-**The main version is NeoForge; once version 1.21.1 is complete, the features are backported to Forge 1.20.1!**
-
----
-
 ## 📖 Wiki Navigation
 
 Table of contents, grouped by functions and usefulness of each topic per tab, in addition to a standard indication of difficulty.
