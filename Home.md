@@ -79,6 +79,23 @@ Topic | Difficulty
 [11-3. Conditional Innate Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/11%E2%80%903.-Conditional-Innate-Skills) | 🔴 Hard
 [11-4. Stacks Conditional Innate Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/11%E2%80%904.-Stacks-Conditional-Innate-Skills) | 🔴 Hard
 
+## 🗡️ Animation Operations
+Register new animations, virtualize animations, or configure existing animations.
+
+Topic | Difficulty
+-- | --
+[[Num] Animation Registry] | 🟡​ Medium - 🟣 Hard
+[[Num] Animation Virtualization]| 🟢 Easy - 🟣 Hard
+[[Num] Animation Configuration]| 🟢 Easy - 🟣 Hard
+[[Num] Animation Static Properties]| 🟢 Easy
+[[Num] Animation Action Properties]| 🟡​ Medium
+[[Num] Animation Attack Properties]| 🟢 Easy
+[[Num] Animation Attack Phase Properties]| 🟡​ Medium
+[[Num] Animation Time Events]| 🟡​ Medium - 🔴 Hard
+[[Num] Animation Entity State]| 🟢 Easy
+[[Num] Animation Playback Speed]| 🟢 Easy
+[[Num] Animation Coord Provider]| 🔴 Hard
+
 ## ⚙️ Third-Party
 _A hand for those things that lie far from us..._
 
