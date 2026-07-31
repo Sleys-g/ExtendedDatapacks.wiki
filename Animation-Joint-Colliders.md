@@ -118,5 +118,5 @@ array_length | Integer | Creates a Multi OBB collider with the specified number 
 
 - Joint names must exist in the animation armature.
 - Invalid joint names will cause the animation to fail during loading.
-- Omitting collider uses Epic Fight's default collider.
+- Omitting collider uses Epic Fight's default weapon collider.
 - Specifying array_length creates a Multi OBB Collider; otherwise, a standard OBB Collider is created.
