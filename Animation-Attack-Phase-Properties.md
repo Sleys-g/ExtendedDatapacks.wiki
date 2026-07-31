@@ -19,14 +19,14 @@ Unlike animation properties, these settings only affect the current phase, allow
 
 Field | Type | Description
 -- | -- | --
-damage | Float | Damage multiplier.
-impact | Float | Impact multiplier.
-armor_negation | Float | Additional armor negation value.
-max_strikes | Float | Additional number of entities that can be hit.
-stun_type | String | Stun applied by this phase.
-swing_sound | Resource Location | Sound played while swinging.
-hit_sound | Resource Location | Sound played when hitting an entity.
-particle | Resource Location | Hit particle spawned on impact.
+`damage` | Float | Damage multiplier.
+`impact` | Float | Impact multiplier.
+`armor_negation` | Float | Additional armor negation value.
+`max_strikes` | Float | Additional number of entities that can be hit.
+`stun_type` | String | Stun applied by this phase.
+`swing_sound` | Resource Location | Sound played while swinging.
+`hit_sound` | Resource Location | Sound played when hitting an entity.
+`particle` | Resource Location | Hit particle spawned on impact.
 
 ---
 
