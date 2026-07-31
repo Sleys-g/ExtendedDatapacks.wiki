@@ -30,10 +30,10 @@ The following playback modifiers are included by default.
 
 Type | Description
 -- | --
-`constant` | Plays the animation at a constant speed.
-`charging` | Gradually increases playback speed while charging.
-`charging_linked` | Smoothly adjusts the speed of charging link animations.
-`air_loop` | Dynamically slows or pauses an airborne animation until the entity approaches the ground.
+`epicfight_edp:constant` | Plays the animation at a constant speed.
+`epicfight_edp:charging` | Gradually increases playback speed while charging.
+`epicfight_edp:charging_linked` | Smoothly adjusts the speed of charging link animations.
+`epicfight_edp:air_loop` | Dynamically slows or pauses an airborne animation until the entity approaches the ground.
 
 ---
 
@@ -52,7 +52,7 @@ Field | Type | Description
 "animation_playback_speed": {
   "type": "constant",
   "params": {
-    "constant": 0.5
+    "epicfight_edp:constant": 0.5
   }
 }
 ```
@@ -72,7 +72,7 @@ Field | Type | Description
 
 ```json
 "animation_playback_speed": {
-  "type": "charging",
+  "type": "epicfight_edp:charging",
   "params": {
     "max_elapse": 0.8
   }
@@ -90,7 +90,7 @@ This modifier does not require any additional parameters.
 
 ```json
 "animation_playback_speed": {
-  "type": "charging_linked"
+  "type": "epicfight_edp:charging_linked"
 }
 ```
 
@@ -105,7 +105,7 @@ This modifier does not require any parameters.
 
 ```json
 "animation_playback_speed": {
-  "type": "air_loop"
+  "type": "epicfight_edp:air_loop"
 }
 ```
 
@@ -160,3 +160,11 @@ This modifier does not require any parameters.
   ]
 }
 ```
+
+## ⚠️ NOTES
+
+- Playback modifiers are evaluated continuously while the animation is playing.
+- Different modifiers may require different parameter objects.
+- If a modifier does not require configuration, the params field may be omitted.
+- Custom playback modifiers can be added by other mods through the public Registry.
+- If the event used is standard and was not added by third parties, the namespace can be omitted, for example "epicfight_edp:air_loop" -> "air_loop"
