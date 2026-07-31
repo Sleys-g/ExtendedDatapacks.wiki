@@ -8,16 +8,6 @@ This property can be applied through any animation operation that supports Attac
 
 ---
 
-## 📋 Property Name
-
-```json
-"animation_attack_properties": {
-    ...
-}
-```
-
----
-
 ## 📚 Available Properties
 
 Field | Type | Description
