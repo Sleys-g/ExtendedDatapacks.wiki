@@ -20,13 +20,13 @@ An attack animation may contain one or multiple phases.
 
 Field | Type | Description
 -- | -- | --
-antic | Float | Anticipation time before the attack starts.
-pre_delay | Float | Delay before hit detection becomes active.
-contact | Float | Time when the attack can hit entities.
-recovery | Float | Recovery period after the attack.
-hand | String | Hand used during this phase (main_hand or off_hand).
-properties | Object | Optional attack modifiers applied only during this phase.
-colliders | Array | List of joint colliders used for hit detection.
+`antic` | Float | Anticipation time before the attack starts.
+`pre_delay` | Float | Delay before hit detection becomes active.
+`contact` | Float | Time when the attack can hit entities.
+`recovery` | Float | Recovery period after the attack.
+`hand` | String | Hand used during this phase (main_hand or off_hand).
+`properties` | Object | Optional attack modifiers applied only during this phase.
+`colliders` | Array | List of joint colliders used for hit detection.
 
 ---
 
