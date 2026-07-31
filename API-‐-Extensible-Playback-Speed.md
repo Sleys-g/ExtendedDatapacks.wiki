@@ -28,7 +28,7 @@ IPlaySpeedModifierParams
  Animation Playback Speed
 ```
 
-> The registry serializes modifier types using DFU (Codec), while modifier parameters are decoded through the MapCodec supplied by each registered type.
+> The registry serializes modifier types using [DFU](https://github.com/Mojang/DataFixerUpper) (Codec), while modifier parameters are decoded through the MapCodec supplied by each registered type.
 
 ---
 
