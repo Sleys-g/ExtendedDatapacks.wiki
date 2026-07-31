@@ -101,6 +101,8 @@ The following example locks the player's movement while allowing every other sta
 }
 ```
 
+---
+
 ## ⚠️ Notes
 - Every field is optional.
 - Only the specified states are modified.
