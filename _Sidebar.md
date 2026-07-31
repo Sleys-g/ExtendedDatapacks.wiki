@@ -39,7 +39,7 @@
   - [[Animation Static-Properties]]
     - [[Animation Entity State]]
     - [[Animation Playback Speed]]
-      - [[Extensible Playback Speed]]
+      - [[API ‐ Extensible Playback Speed]]
     - [[Animation Time Events]]
       - [[Extensible Time Events]]
   - [[Animation Action-Properties]]
