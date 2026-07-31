@@ -31,11 +31,11 @@ Contains the systems you'll use most often: styles, skill data, item properties,
 
 Topic | Difficulty
 -- | --
-[00. For Data-Driven Folders](https://github.com/Sleys-g/ExtendedDatapacks/wiki/00.-For-Data%E2%80%90Driven-Folders) | 🟡 Medium
-[01. Skill Datakeys & Styles](https://github.com/Sleys-g/ExtendedDatapacks/wiki/01.-Skill-Datakeys-&-Styles) | 🟡 Medium
-[02. Passive Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/02.-Passive-Skills) | 🟢 Easy
-[09. Weapon Categories](https://github.com/Sleys-g/ExtendedDatapacks/wiki/09.-Weapon-Categories) | 🟢 Easy
-[12. Item Properties](https://github.com/Sleys-g/ExtendedDatapacks/wiki/12.-Item-Properties) | 🟢 Easy
+[For Data‐Driven Folders](https://github.com/Sleys-g/ExtendedDatapacks/wiki/For-Data%E2%80%90Driven-Folders) | 🟡 Medium
+[Skill Datakeys & Styles](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Skill-Datakeys-&-Styles) | 🟡 Medium
+[Passive Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Passive-Skills) | 🟢 Easy
+[Weapon Categories](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Weapon-Categories) | 🟢 Easy
+[Item Properties](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Item-Properties) | 🟢 Easy
 
 ## 👁️ Visuals 
 _Open ye your eyes and see!_
@@ -44,12 +44,12 @@ Everything related to visual presentation: weapon models, swing trails, shader e
 
 Topic | Difficulty
 -- | --
-[03. Zoom Types](https://github.com/Sleys-g/ExtendedDatapacks/wiki/03.-Zoom-Types) | 🟢 Easy
-[06. Weapon Models per Style](https://github.com/Sleys-g/ExtendedDatapacks/wiki/06.-Weapon-Models-per-Style) | 🟡 Medium
-[05. Advanced Swing Trails](https://github.com/Sleys-g/ExtendedDatapacks/wiki/05.-Advanced-Swing-Trails) | 🟡 Medium
-[08-1. Shader Effects I](https://github.com/Sleys-g/ExtendedDatapacks/wiki/08%E2%80%901.-Shader-Effects-I) | 🔴 Hard
-[08-2. Shader Effects II](https://github.com/Sleys-g/ExtendedDatapacks/wiki/08%E2%80%902.-Shader-Effects-II) | 🔴 Hard
-[10. Overlays Effects](https://github.com/Sleys-g/ExtendedDatapacks/wiki/10.-Overlay-Effects) | 🔴 Hard
+[Zoom Types](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Zoom-Types) | 🟢 Easy
+[Weapon Models per Style](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Weapon-Models-per-Style) | 🟡 Medium
+[Advanced Swing Trails](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Advanced-Swing-Trails) | 🟡 Medium
+[Shader Effects I](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Shader-Effects-I) | 🔴 Hard
+[Shader Effects II](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Shader-Effects-II) | 🔴 Hard
+[Overlays Effects](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Overlay-Effects) | 🔴 Hard
 
 ## ⚔️ Combat
 _Whatsoever thy hand findeth to do, do it with thy might_
@@ -58,26 +58,26 @@ Gameplay-oriented mechanics that affect how weapons in combat, such as charged a
 
 Topic | Difficulty
 -- | --
-[04. Charged Attacks](https://github.com/Sleys-g/ExtendedDatapacks/wiki/04.-Charged-Attacks) | 🟡 Medium
+[Charged Attacks](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Charged-Attacks) | 🟡 Medium
 
 ## 🗝️ Skill Builder
 It allows you to modify the current skills system, allowing you to add categories to them, whether passive or guards.
 
 Topic | Difficulty
 -- | --
-[07-1. Add Icon to Skill Category](https://github.com/Sleys-g/ExtendedDatapacks/wiki/07%E2%80%901.-Add-Icon-to-Skill-Category) | 🟢 Easy
-[07-2. Add Category to Passive Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/07%E2%80%902-Add-Category-to-Passive-Skills) | 🟢 Easy
-[07-3. Add Category to Guard Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/07%E2%80%903.-Add-Category-to-Guard-Skills) | 🔴 Hard
+[Add Icon to Skill Category](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Add-Icon-to-Skill-Category) | 🟢 Easy
+[Add Category to Passive Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Add-Category-to-Passive-Skills) | 🟢 Easy
+[Add Category to Guard Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Add-Category-to-Guard-Skills) | 🔴 Hard
 
 ## 🛠️ Innate Builder
 Create, clone, and customize innate skills from existing animations. From simple activation skills to advanced conditional and holdable abilities!
 
 Topic | Difficulty
 -- | --
-[11-1. Simple Innate Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/11%E2%80%901.-Simple-Innate-Skills) | 🟡 Medium
-[11-2. Holdable Innate Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/11%E2%80%902.-Holdable-Innate-Skills) | 🔴 Hard
-[11-3. Conditional Innate Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/11%E2%80%903.-Conditional-Innate-Skills) | 🔴 Hard
-[11-4. Stacks Conditional Innate Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/11%E2%80%904.-Stacks-Conditional-Innate-Skills) | 🔴 Hard
+[Simple Innate Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Simple-Innate-Skills) | 🟡 Medium
+[Holdable Innate Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Holdable-Innate-Skills) | 🔴 Hard
+[Conditional Innate Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Conditional-Innate-Skills) | 🔴 Hard
+[Stacks Conditional Innate Skills](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Stacks-Conditional-Innate-Skills) | 🔴 Hard
 
 ## 🗡️ Animation Operations
 Register new animations, virtualize animations, or configure existing animations.
@@ -104,5 +104,5 @@ Compatibility guides and integrations for external mods. These pages explain how
 
 Topic | Difficulty
 -- | --
-[[TPC] Combat Evolution](https://github.com/Sleys-g/ExtendedDatapacks/wiki/%5BTPC%5D-Combat-Evolution) | 🟡 Medium
-[[TPC] Weapons of Miracle](https://github.com/Sleys-g/ExtendedDatapacks/wiki/%5BTPC%5D-Weapons-of-Miracle) | 🟢 Easy
+[Combat Evolution](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Combat-Evolution) | 🟡 Medium
+[Weapons of Miracle](https://github.com/Sleys-g/ExtendedDatapacks/wiki/Weapons-of-Miracle) | 🟢 Easy
