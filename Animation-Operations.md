@@ -58,3 +58,13 @@ Configuration modifies an animation that already exists.
 Instead of creating a new animation, this operation updates properties such as animation behavior, timing, events, or other configurable parameters.
 
 Both registered animations and virtual animations can be configured.
+
+---
+
+## ⚠️ IMPORTANT NOTES
+
+Operations are executed in a fixed order: Register → Virtualize → Configure.
+Only registered animations become part of Epic Fight's animation registry.
+Virtual animations are runtime clones and cannot be used wherever a registered animation is required.
+Configure can modify both registered and virtual animations.
+The Skill Builder generates virtual animations internally, allowing them to be customized during the configuration stage.
