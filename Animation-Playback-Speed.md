@@ -161,6 +161,8 @@ This modifier does not require any parameters.
 }
 ```
 
+---
+
 ## ⚠️ NOTES
 
 - Playback modifiers are evaluated continuously while the animation is playing.
