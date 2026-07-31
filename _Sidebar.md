@@ -12,6 +12,7 @@
 - [[Zoom Types]]
 - [[Weapon Models per Style]]
 - [[Advanced Swing Trails]]
+- [[Weapons Passive Particles]]
 - [[Shader Effects I]]
 - [[Shader Effects II]]
 
