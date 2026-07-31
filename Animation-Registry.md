@@ -51,7 +51,6 @@ Field | Type | Description
 `armature` | Resource Location | Armature used by the animation.
 
 > 💡 Some animation types introduce additional fields!
-
 ---
 
 ## 🎬 Type-Specific Parameters
