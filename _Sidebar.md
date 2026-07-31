@@ -5,16 +5,16 @@
 
 **🧰 Core**
 - [[Skill Datakeys & Styles]]
-- [[Passive-Skills]]
-- [[Weapon-Categories]]
-- [[Item-Properties]]
+- [[Passive Skills]]
+- [[Weapon Categories]]
+- [[Item Properties]]
 
 **👁️ Visuals**
-- [[Zoom-Types]]
-- [[Weapon-Models-per-Style]]
-- [[Advanced-Swing-Trails]]
-- [[Shader-Effects-I]]
-- [[Shader-Effects-II]]
+- [[Zoom Types]]
+- [[Weapon Models per Style]]
+- [[Advanced Swing Trails]]
+- [[Shader Effects I]]
+- [[Shader Effects II]]
 
 **⚔️ Combat**
 - [[Charged-Attacks]]
