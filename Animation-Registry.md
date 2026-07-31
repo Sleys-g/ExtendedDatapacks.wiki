@@ -47,7 +47,7 @@ Field | Type | Description
 -- | -- | --
 `type` | String | Animation type to register.
 `transition_time` | Float | Blend time when entering the animation.
-`animation` | String | Animation file (./assets/efdg/animmodels/animations/*).
+`animation` | String | Animation file (./assets/<namespace>/animmodels/animations/*).
 `armature` | Resource Location | Armature used by the animation.
 
 > 💡 Some animation types introduce additional fields!
