@@ -1,7 +1,7 @@
 **EF: Extended Datapacks**
 
 - [[Home]]
-- [[For-Data‐Driven-Folders]]
+- [[For Data‐Driven Folders]]
 
 **🧰 Core**
 - [[Skill Datakeys & Styles]]
