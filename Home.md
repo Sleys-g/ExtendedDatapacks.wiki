@@ -84,6 +84,7 @@ Register new animations, virtualize animations, or configure existing animations
 
 Topic | Difficulty
 -- | --
+[[Num] Animation Operations] | 🟢 Easy
 [[Num] Animation Registry] | 🟡​ Medium - 🟣 Hard
 [[Num] Animation Virtualization]| 🟢 Easy - 🟣 Hard
 [[Num] Animation Configuration]| 🟢 Easy - 🟣 Hard
