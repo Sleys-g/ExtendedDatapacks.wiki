@@ -43,7 +43,9 @@
   - [[Animation Action-Properties]]
     - [[Animation Coord Provider]]
   - [[Animation Attack-Properties]]
+    - [[Animation Attack Phases]]
     - [[Animation Attack Phase Properties]]
+    - [[Animation Joint Colliders]]
 
 **⚙️ Third-Party**
 - [[Combat Evolution]]
