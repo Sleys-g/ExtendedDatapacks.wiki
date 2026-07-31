@@ -20,7 +20,7 @@ Field | Type | Description
 -- | -- | --
 `turning_locked` | Boolean | Prevents the entity from turning while the animation is active.
 `movement_locked` | Boolean | Prevents movement during the animation.
-`attacking` | Boolean` | Marks the animation as an attacking state.
+`attacking` | Boolean | Marks the animation as an attacking state.
 `combo_attack_doable` | Boolean | Allows combo attacks to continue from this animation.
 `skill_executable` | Boolean | Allows skills to be executed while this animation is active.
 `can_use_item` | Boolean | Allows item usage during the animation.
