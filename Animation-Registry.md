@@ -112,9 +112,9 @@ The following animation types all use the same structure
 In addition to the common fields, they require a phases array.
 
 See
-- [[Animation Attack Phase]]
+- [[Animation Attack Phases]]
 - [[Animation Attack Phase Properties]]
-- [[Animation Joint Collider]]
+- [[Animation Joint Colliders]]
 
 for a complete explanation of attack phases.
 
