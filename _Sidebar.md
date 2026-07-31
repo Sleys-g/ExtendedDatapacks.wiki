@@ -1,9 +1,8 @@
 **EF: Extended Datapacks**
-
 - [[Home]]
-- [[For Data‐Driven Folders]]
 
 **🧰 Core**
+- [[For Data‐Driven Folders]]
 - [[Skill Datakeys & Styles]]
 - [[Passive Skills]]
 - [[Weapon Categories]]
