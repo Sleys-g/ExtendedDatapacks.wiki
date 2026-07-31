@@ -4,7 +4,7 @@
 - [[For-Data‐Driven-Folders]]
 
 **🧰 Core**
-- [[Skill-Datakeys-&-Styles]]
+- [[Skill Datakeys & Styles]]
 - [[Passive-Skills]]
 - [[Weapon-Categories]]
 - [[Item-Properties]]
