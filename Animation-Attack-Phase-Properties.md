@@ -54,7 +54,7 @@ particle | Resource Location | Hit particle spawned on impact.
     "max_strikes": 3,
     "armor_negation": 15,
     "stun_type": "knockdown",
-    "swing_sound": "minecraft:entity.player.attack.sweep",
+    "swing_sound": "epicfight:entity.weapon.whoosh",
     "hit_sound": "epicfight:entity.hit.blade",
     "particle": "epicfight:hit_blade"
   }
