@@ -180,8 +180,8 @@ ALL | Every valid entity in range.
   "side": "server",
   "start": 0.5,
   "params": {
-    "entity_type": "minecraft:vex",
-    "target_mode": "ALL_HOSTILE",
+    "entity_type": "wom:ender_hand",
+    "target_mode": "TARGET_GROUP",
     "area": 10.0
   }
 }
