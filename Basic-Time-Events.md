@@ -15,7 +15,7 @@ invulnerability | Grants temporary invulnerability using the built-in effect.
 
 ---
 
-## PLAY_ANIMATION
+## Play Animation
 Starts another animation when the event is triggered.
 
 Field | Type | Description
@@ -37,7 +37,7 @@ transition_time | float | Blend time used when switching to the new animation.
 
 ---
 
-## COMMAND_PAYLOAD
+## Command Payload
 Executes a Minecraft command.
 
 Commands are executed from the animated entity using permission level 4, allowing events to trigger arbitrary server-side behavior.
@@ -59,7 +59,7 @@ command | String | Command to execute.
 
 ---
 
-## INVULNERABILITY
+## Invulnerability
 Applies the built-in Invulnerability effect for a fixed number of ticks.
 
 Field | Type | Description
