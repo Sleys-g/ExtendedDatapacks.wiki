@@ -5,13 +5,13 @@ Unlike Basic Events, these events have direct gameplay consequences such as movi
 ---
 
 ## Available Events
-Event | Description
--- | --
-translate | Moves the animated entity by a relative offset.
-teleport | Instantly teleports the animated entity.
-thunder | Performs a lightning-based attack using the animation's attack data.
-shoot_projectile (Beta) | Fires a projectile from a model joint.
-summon_owned_entity (Beta) | Spawns owned entities targeting nearby enemies.
+Event | Description | Side
+-- | -- | --
+translate | Moves the animated entity by a relative offset. | Client
+teleport | Instantly teleports the animated entity. | Server
+thunder | Performs a lightning-based attack using the animation's attack data. | Server
+shoot_projectile (Beta) | Fires a projectile from a model joint. | Server
+summon_owned_entity (Beta) | Spawns owned entities targeting nearby enemies. | Server
 
 ---
 
