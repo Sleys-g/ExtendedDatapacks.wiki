@@ -170,8 +170,8 @@ area | float | Search radius.
 ### Target Modes
 Mode | Description
 -- | --
-TARGET | Current attack target only.
-TARGET_GROUP | Entities around the current target.
+TARGET | Current attack target only + hostile.
+TARGET_GROUP | Entities target type + hostile.
 ALL_HOSTILE | All hostile entities in range.
 ALL | Every valid entity in range.
 ```json
