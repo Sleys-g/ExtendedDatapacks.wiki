@@ -72,7 +72,7 @@ amount | Float | Density multiplier.
 ```
 
 > This event requires the current weapon to have Weaponry Data registered. 
-> Weapon shapes are documented separately in the Weaponry Data section.
+> Weapon shapes are documented separately in the [[Weaponry Data]] section.
 
 ---
 
