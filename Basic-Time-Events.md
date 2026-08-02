@@ -21,6 +21,7 @@ Field | Type | Description
 animation | ResourceLocation | Animation to play.
 transition_time | float | Blend time used when switching to the new animation.
 
+### Example
 ```json
 {
   "type": "epicfight_edp:play_animation",
@@ -44,6 +45,7 @@ Field | Type | Description
 -- | -- | --
 command | String | Command to execute.
 
+### Example
 ```json
 {
   "type": "epicfight_edp:command_payload",
@@ -64,6 +66,7 @@ Field | Type | Description
 -- | -- | --
 invulnerability_ticks | integer | Duration of the effect in ticks.
 
+### Example
 ```json
 {
   "type": "epicfight_edp:invulnerability",
