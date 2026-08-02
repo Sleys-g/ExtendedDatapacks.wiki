@@ -94,8 +94,7 @@ IAnimationEventType
 ### Example
 
 ```java
-public enum ExampleAnimationEvents
-        implements IAnimationEventType {
+public enum ExampleAnimationEvents implements IAnimationEventType {
 
     EXAMPLE(ExampleEvent.CODEC);
 
