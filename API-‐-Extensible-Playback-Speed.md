@@ -54,8 +54,7 @@ IPlaySpeedModifierParams
 ### Example
 
 ```java
-public record ConstantAnimationSpeed(Float constant)
-        implements IPlaySpeedExternalModifierParams {
+public record ConstantAnimationSpeed(Float constant) implements IPlaySpeedExternalModifierParams {
 
     public static final MapCodec<ConstantAnimationSpeed> CODEC =
         RecordCodecBuilder.mapCodec(instance ->
@@ -95,8 +94,7 @@ IPlaySpeedModifierType
 ### Example
 
 ```java
-public enum ExamplePlaybackTypes
-        implements IPlaySpeedModifierType {
+public enum ExamplePlaybackTypes implements IPlaySpeedModifierType {
 
     CONSTANT(ConstantAnimationSpeed.CODEC);
 
@@ -194,5 +192,7 @@ allowing every modifier to define its own JSON structure independently.
 
 ## ⚠️ NOTES
 
-- If you attempt to register a new Playback, your mod must be declared as dependent and loaded before it, as all the functions present execute very early.
+- Custom events should implement IPlaySpeedExternalModifierParams instead of IPlaySpeedModifierParams.
+- Registration must occur before Extended Datapacks initializes its animation registries.
+- Your mod must be loaded before Extended Datapacks if it contributes additional animation events.
 
