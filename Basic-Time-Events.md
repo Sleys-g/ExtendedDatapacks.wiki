@@ -2,16 +2,14 @@ Basic Events provide generic animation utilities that are commonly used across m
 
 Unlike particle or gameplay events, these events focus on controlling animation flow or executing general-purpose actions.
 
-Available Events
-
 ---
 
 ## Available Events
-Event | Description
--- | --
-play_animation | Starts another Epic Fight animation.
-command_payload | Executes a server command.
-invulnerability | Grants temporary invulnerability using the built-in effect.
+Event | Description | Side
+-- | -- | --
+play_animation | Starts another Epic Fight animation. | Server
+command_payload | Executes a server command. | Server
+invulnerability | Grants temporary invulnerability using the built-in effect. | Server
 
 ---
 
