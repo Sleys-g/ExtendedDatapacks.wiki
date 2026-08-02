@@ -41,7 +41,7 @@
     - [[Animation Playback Speed]]
       - [[API ‐ Extensible Playback Speed]]
     - [[Animation Time Events]]
-      - [[Extensible Time Events]]
+      - [[API ‐ Extensible Time Events]]
   - [[Animation Action Properties]]
     - [[Animation Coord Provider]]
   - [[Animation Attack Properties]]
