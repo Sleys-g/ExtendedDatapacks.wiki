@@ -20,6 +20,7 @@ Moves the animated entity by a relative offset.
 
 Unlike `teleport`, this performs a normal movement using Minecraft's movement system (MoverType.SELF), allowing collisions and other movement logic to be respected.
 
+### Example
 ```json
 {
   "type": "epicfight_edp:translate",
@@ -60,6 +61,7 @@ TARGET_FRONT | Places the entity in front of the target.
 TARGET_BEHIND | Places the entity behind the target.
 GROUND | Moves horizontally, then snaps to the terrain height.
 
+### Example
 ```json
 {
   "type": "epicfight_edp:teleport",
@@ -86,6 +88,8 @@ Nearby hostile entities are struck by visual lightning while receiving Epic Figh
 
 ### Parameters
 This event has no parameters.
+
+### Example
 ```json
 {
   "type": "epicfight_edp:thunder",
@@ -130,6 +134,7 @@ TARGET | Shoots directly toward the current target.
 HOMING | Predicts target movement before firing.
 FORWARD_FLAT | Horizontal forward direction.
 
+### Example
 ```json
 {
   "type": "epicfight_edp:shoot_projectile",
@@ -174,6 +179,8 @@ TARGET | Current attack target only + hostile.
 TARGET_GROUP | Entities target type + hostile.
 ALL_HOSTILE | All hostile entities in range.
 ALL | Every valid entity in range.
+
+### Example
 ```json
 {
   "type": "epicfight_edp:summon_owned_entity",
