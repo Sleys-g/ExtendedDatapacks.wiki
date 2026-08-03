@@ -182,7 +182,7 @@ x_rotation | Rotation around the X axis.
 y_rotation | Rotation around the Y axis.
 z_rotation | Rotation around the Z axis.
 
-> All rotations are specified in degrees.
+> 💡 All rotations are specified in degrees.
 
 ---
 
@@ -197,7 +197,7 @@ ARC | Curve
 SQUARE | Distribution
 CUBE | Distribution
 
-> This distinction is important because curve-based shapes generate particles along a path, while distribution shapes generate particles inside a volume.
+> 💡 This distinction is important because curve-based shapes generate particles along a path, while distribution shapes generate particles inside a volume.
 
 ---
 
