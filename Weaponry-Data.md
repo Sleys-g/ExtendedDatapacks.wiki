@@ -77,7 +77,7 @@ A straight line.
 ```
 
 Additional properties:
-- None
+**None**
 
 ### PARABOLIC
 ```
