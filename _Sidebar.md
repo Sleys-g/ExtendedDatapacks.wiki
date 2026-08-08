@@ -1,5 +1,6 @@
 **EF: Extended Datapacks**
 - [[Home]]
+- [[Recent Changes]]
 
 **📦 Data**
 - [[For Data‐Driven Folders]]
