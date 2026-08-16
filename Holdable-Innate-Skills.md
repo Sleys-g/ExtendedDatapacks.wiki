@@ -76,15 +76,14 @@ Holdable skills support both `"mono_phase"` and `"multi_phase"` property layouts
 
 Field | Type | Description
 -- | -- | --
-modid | String | The target mod namespace used to register the skill.
-name | String | Unique internal identifier for your custom innate skill.
-reduceSpeed | Boolean | If true, heavily slows down player movement speed while channeling the charge.
-chargeAnimation | String | The loop animation path played continuously while holding down the skill key.
-minChargingTicks | Integer | Minimum ticks required to channel before a valid activation release can be triggered.
-maxChargingTicks | Integer | Hard tick threshold cap used to determine and calculate the highest charge phase tier.
-maxAllowedCharging | Integer | Maximum ticks a player can sustain a charge before automatic cancellation.
-animation | String | The resource location path to the final attack animation played upon releasing the key.
-properties_type | String | Must be set strictly to "multi_phase" to allow consecutive tier evaluation.
+`modid` | String | The target mod namespace used to register the skill.
+`name` | String | Unique internal identifier for your custom innate skill.
+`reduceSpeed` | Boolean | If true, heavily slows down player movement speed while channeling the charge.
+`chargeAnimation` | String | The loop animation path played continuously while holding down the skill key.
+`minChargingTicks` | Integer | Minimum ticks required to channel before a valid activation release can be triggered.
+`maxChargingTicks` | Integer | Hard tick threshold cap used to determine and calculate the highest charge phase tier.
+`maxAllowedCharging` | Integer | Maximum ticks a player can sustain a charge before automatic cancellation.
+`animation` | String | The resource location path to the final attack animation played upon releasing the key.
 
 ## ⚔️ Combat Properties Matrix
 The nested fields inside the properties block control the weapon's direct gameplay mechanics during execution
