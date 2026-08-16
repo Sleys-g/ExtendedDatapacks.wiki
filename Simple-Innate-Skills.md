@@ -30,13 +30,15 @@ The configuration supports both `"mono_phase"` and `"multi_phase"` property layo
   "animation": "epicfight:biped/skill/sharp_stab",
   "properties_type": "mono_phase",
 
-  "properties": {
-    "max_strikes": 1.0,
-    "damage_multiplier": 7.0,
-    "armor_negation": 20.0,
-    "impact": 1.6,
-    "stun_type": "long"
-  },
+  "properties": [
+    {
+      "max_strikes": 1.0,
+      "damage_multiplier": 7.0,
+      "armor_negation": 20.0,
+      "impact": 1.6,
+      "stun_type": "long"
+    }
+  ],
 
   "tooltip": [
     {
@@ -75,6 +77,9 @@ armor_negation | Float | Percentage value of the victim's armor ignored during d
 impact | Float | Stagger intensity and hit-reaction strength forced onto the target.
 stun_type | String | The visual/mechanical stun state applied on hit (See options below).
 extra_damage| Boolean | Allows the ability's damage to scale with the Sweeping Edge enchantment.
+`swing_sound` | Resource Location | Sound played while swinging.
+`hit_sound` | Resource Location | Sound played when hitting an entity.
+`particle` | Resource Location | Hit particle spawned on impact.
 
 ## 💥 Valid Hit Stun Types
 When defining your stun_type string value, use any of the following standard identifiers (case-insensitive but lowercase matches conventions):
