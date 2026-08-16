@@ -37,8 +37,6 @@ Holdable skills support both `"mono_phase"` and `"multi_phase"` property layouts
   "minChargingTicks": 10,
 
   "animation": "epicfight:biped/skill/steel_whirlwind",
-  "properties_type": "multi_phase",
-
   "properties": [
     {
       "max_strikes": 1.0,
