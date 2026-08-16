@@ -71,12 +71,12 @@ The nested fields inside the properties block control the weapon's direct gamepl
 
 Property | Type | Description
 -- | -- | --
-max_strikes | Float | Maximum number of targets/entities that can be hit in a single sweep.
-damage_multiplier | Float | Raw base attack damage scaling factor.
-armor_negation | Float | Percentage value of the victim's armor ignored during damage calculations.
-impact | Float | Stagger intensity and hit-reaction strength forced onto the target.
-stun_type | String | The visual/mechanical stun state applied on hit (See options below).
-extra_damage| Boolean | Allows the ability's damage to scale with the Sweeping Edge enchantment.
+`max_strikes` | Float | Maximum number of targets/entities that can be hit in a single sweep.
+`damage_multiplier` | Float | Raw base attack damage scaling factor.
+`armor_negation` | Float | Percentage value of the victim's armor ignored during damage calculations.
+`impact` | Float | Stagger intensity and hit-reaction strength forced onto the target.
+`stun_type` | String | The visual/mechanical stun state applied on hit (See options below).
+`extra_damage` | Boolean | Allows the ability's damage to scale with the Sweeping Edge enchantment.
 `swing_sound` | Resource Location | Sound played while swinging.
 `hit_sound` | Resource Location | Sound played when hitting an entity.
 `particle` | Resource Location | Hit particle spawned on impact.
