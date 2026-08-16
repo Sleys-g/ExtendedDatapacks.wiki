@@ -59,10 +59,9 @@ The configuration supports both `"mono_phase"` and `"multi_phase"` property layo
 
 Field | Type | Description
 -- | -- | --
-modid | String | The target mod namespace used to register the skill.
-name | String | Unique internal identifier for your custom innate skill.
-animation | String | The resource location path to the core attack animation file.
-properties_type | String | Must be set strictly to "mono_phase" for simple skills.
+`modid` | String | The target mod namespace used to register the skill.
+`name` | String | Unique internal identifier for your custom innate skill.
+`animation` | String | The resource location path to the core attack animation file.
 
 ## ⚔️ Combat Properties Matrix
 The nested fields inside the properties block control the weapon's direct gameplay mechanics during execution
