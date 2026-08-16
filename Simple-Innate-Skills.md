@@ -28,8 +28,6 @@ The configuration supports both `"mono_phase"` and `"multi_phase"` property layo
   "name": "fatal_sharp_stab",
 
   "animation": "epicfight:biped/skill/sharp_stab",
-  "properties_type": "mono_phase",
-
   "properties": [
     {
       "max_strikes": 1.0,
