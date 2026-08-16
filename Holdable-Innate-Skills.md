@@ -39,20 +39,20 @@ Holdable skills support both `"mono_phase"` and `"multi_phase"` property layouts
   "animation": "epicfight:biped/skill/steel_whirlwind",
   "properties_type": "multi_phase",
 
-  "properties": {
-    "0": {
+  "properties": [
+    {
       "max_strikes": 1.0,
       "damage_multiplier": 1.2,
       "impact": 1.0,
       "stun_type": "SHORT"
     },
-    "1": {
+    {
       "max_strikes": 2.0,
       "damage_multiplier": 1.6,
       "impact": 1.5,
       "stun_type": "SHORT"
     },
-    "2": {
+    {
       "max_strikes": 3.0,
       "damage_multiplier": 2.0,
       "armor_negation": 10.0,
@@ -60,7 +60,7 @@ Holdable skills support both `"mono_phase"` and `"multi_phase"` property layouts
       "stun_type": "KNOCKBACK",
       "extra_damage": true
     }
-  },
+  ],
 
   "tooltip": [
     {
@@ -93,12 +93,15 @@ The nested fields inside the properties block control the weapon's direct gamepl
 
 Property | Type | Description
 -- | -- | --
-max_strikes | Float | Maximum number of targets/entities that can be hit in a single sweep.
-damage_multiplier | Float | Raw base attack damage scaling factor.
-armor_negation | Float | Percentage value of the victim's armor ignored during damage calculations.
-impact | Float | Stagger intensity and hit-reaction strength forced onto the target.
-stun_type | String | The visual/mechanical stun state applied on hit (See options below).
-extra_damage| Boolean | Allows the ability's damage to scale with the Sweeping Edge enchantment.
+`max_strikes` | Float | Maximum number of targets/entities that can be hit in a single sweep.
+`damage_multiplier` | Float | Raw base attack damage scaling factor.
+`armor_negation` | Float | Percentage value of the victim's armor ignored during damage calculations.
+`impact` | Float | Stagger intensity and hit-reaction strength forced onto the target.
+`stun_type` | String | The visual/mechanical stun state applied on hit (See options below).
+`extra_damage` | Boolean | Allows the ability's damage to scale with the Sweeping Edge enchantment.
+`swing_sound` | Resource Location | Sound played while swinging.
+`hit_sound` | Resource Location | Sound played when hitting an entity.
+`particle` | Resource Location | Hit particle spawned on impact.
 
 ## 💥 Valid Hit Stun Types
 When defining your stun_type string value, use any of the following standard identifiers (case-insensitive but lowercase matches conventions):
