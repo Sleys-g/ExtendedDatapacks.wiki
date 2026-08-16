@@ -19,9 +19,6 @@ Use this path to ship categories natively pre-configured inside your mod jar fil
 ---
 
 ## 📄 JSON Structure & Schema
-
-The configuration supports both `"mono_phase"` and `"multi_phase"` property layouts, depending on the requirements of the skill. The example below uses the `"mono_phase"` setup for clarity.
-
 ```json
 {
   "modid":"epicfight",
