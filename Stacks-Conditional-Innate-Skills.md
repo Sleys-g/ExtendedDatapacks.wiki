@@ -33,37 +33,43 @@ This is an extension of conditional skills; it supports the same number of param
       "animation": "epicfight:biped/skill/battojutsu",
       "properties_type": "mono_phase",
       "stacks": 1,
-      "properties": {
-        "max_strikes": 1.0,
-        "damage_multiplier": 5.0,
-        "armor_negation": 20.0,
-        "impact": 1.6,
-        "stun_type": "long"
-      }
+      "properties": [
+        {
+          "max_strikes": 1.0,
+          "damage_multiplier": 5.0,
+          "armor_negation": 20.0,
+          "impact": 1.6,
+          "stun_type": "long"
+        }
+      ]
     },
     "sprinting": {
       "animation": "epicfight:biped/skill/battojutsu_dash",
       "properties_type": "mono_phase",
       "stacks": 2,
-      "properties": {
-        "max_strikes": 1.0,
-        "damage_multiplier": 8.0,
-        "armor_negation": 20.0,
-        "impact": 1.6,
-        "stun_type": "long"
-      }
+      "properties": [
+        {
+          "max_strikes": 1.0,
+          "damage_multiplier": 8.0,
+          "armor_negation": 20.0,
+          "impact": 1.6,
+          "stun_type": "long"
+        }
+      ]
     },
     "kneeling": {
       "animation": "epicfight:biped/skill/wrathful_lighting",
       "properties_type": "mono_phase",
       "stacks": 4,
-      "properties": {
-        "max_strikes": 1.0,
-        "damage_multiplier": 16.0,
-        "armor_negation": 20.0,
-        "impact": 1.6,
-        "stun_type": "long"
-      }
+      "properties": [
+        {
+          "max_strikes": 1.0,
+          "damage_multiplier": 16.0,
+          "armor_negation": 20.0,
+          "impact": 1.6,
+          "stun_type": "long"
+        }
+      ]
     }
   },
 
@@ -88,23 +94,25 @@ This is an extension of conditional skills; it supports the same number of param
 
 Field | Type | Description
 -- | -- | --
-modid | String | The target mod namespace used to register the skill.
-name | String | Unique internal identifier for your custom innate skill.
-animation | String | The resource location path to the core attack animation file.
-stacks | Integer | The number of skill points needed to execute and be consumed; the skill will consume the same number of points needed to execute.
-properties_type | String | Must be set strictly to "mono_phase" for simple skills.
+`modid` | String | The target mod namespace used to register the skill.
+`name` | String | Unique internal identifier for your custom innate skill.
+`animation` | String | The resource location path to the core attack animation file.
+`stacks` | Integer | The number of skill points needed to execute and be consumed; the skill will consume the same number of points needed to execute.
 
 ## ⚔️ Combat Properties Matrix
 The nested fields inside the properties block control the weapon's direct gameplay mechanics during execution
 
 Property | Type | Description
 -- | -- | --
-max_strikes | Float | Maximum number of targets/entities that can be hit in a single sweep.
-damage_multiplier | Float | Raw base attack damage scaling factor.
-armor_negation | Float | Percentage value of the victim's armor ignored during damage calculations.
-impact | Float | Stagger intensity and hit-reaction strength forced onto the target.
-stun_type | String | The visual/mechanical stun state applied on hit (See options below).
-extra_damage| Boolean | Allows the ability's damage to scale with the Sweeping Edge enchantment.
+`max_strikes` | Float | Maximum number of targets/entities that can be hit in a single sweep.
+`damage_multiplier` | Float | Raw base attack damage scaling factor.
+`armor_negation` | Float | Percentage value of the victim's armor ignored during damage calculations.
+`impact` | Float | Stagger intensity and hit-reaction strength forced onto the target.
+`stun_type` | String | The visual/mechanical stun state applied on hit (See options below).
+`extra_damage` | Boolean | Allows the ability's damage to scale with the Sweeping Edge enchantment.
+`swing_sound` | Resource Location | Sound played while swinging.
+`hit_sound` | Resource Location | Sound played when hitting an entity.
+`particle` | Resource Location | Hit particle spawned on impact.
 
 ## 💥 Valid Hit Stun Types
 When defining your stun_type string value, use any of the following standard identifiers (case-insensitive but lowercase matches conventions):
