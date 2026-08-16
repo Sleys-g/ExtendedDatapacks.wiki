@@ -92,6 +92,7 @@ Field | Type | Description
 `modid` | String | The target mod namespace used to register the skill.
 `name` | String | Unique internal identifier for your custom innate skill.
 `animation` | String | The resource location path to the core attack animation file.
+`disableTooltipProperties` | Boolean| This prevents properties from being displayed in the tooltip, useful if you want to build a custom tooltip.
 `stacks` | Integer | The number of skill points needed to execute and be consumed; the skill will consume the same number of points needed to execute.
 
 ## ⚔️ Combat Properties Matrix
