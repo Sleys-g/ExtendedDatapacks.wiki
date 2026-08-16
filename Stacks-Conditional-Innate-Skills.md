@@ -19,11 +19,6 @@ Use this path to ship categories natively pre-configured inside your mod jar fil
 ---
 
 ## 📄 JSON Structure & Schema
-
-The Conditional skills configuration supports both `"mono_phase"` and `"multi_phase"` property layouts, depending on the requirements of the skill. The example below uses the `"mono_phase"` setup for clarity for each condition.
-
-This is an extension of conditional skills; it supports the same number of parameters and the same tooltip system (normal, sprinting, in_air, kneeling, use_item).
-
 ```json
 {
   "modid": "epicfight",
