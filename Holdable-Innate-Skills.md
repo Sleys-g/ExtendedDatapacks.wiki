@@ -82,6 +82,7 @@ Field | Type | Description
 `maxChargingTicks` | Integer | Hard tick threshold cap used to determine and calculate the highest charge phase tier.
 `maxAllowedCharging` | Integer | Maximum ticks a player can sustain a charge before automatic cancellation.
 `animation` | String | The resource location path to the final attack animation played upon releasing the key.
+`disableTooltipProperties` | Boolean| This prevents properties from being displayed in the tooltip, useful if you want to build a custom tooltip.
 `playbackForCharging` | Boolean (optional, default false) | Modifies the animation playback speed based on the load; initially it will be normal and then it will slow down while loading.
 `playbackForRelease` | Boolean (optional, default false) | The speed of the animation depends on the amount of charge it carries when released.
 
