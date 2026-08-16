@@ -23,8 +23,6 @@ Use this path to ship categories natively pre-configured inside your mod jar fil
 ---
 
 ## 📄 JSON Structure & Schema
-Holdable skills support both `"mono_phase"` and `"multi_phase"` property layouts. In the `"multi_phase"` configuration shown below, each phase entry (`"0"`, `"1"`, `"2"`) maps to a specific attack phase of the animation. Since a single animation can contain multiple attack phases (hits), each phase may define its own independent set of properties.
-
 ```json
 {
   "modid":"epicfight",
