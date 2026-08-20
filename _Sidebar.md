@@ -19,6 +19,7 @@
 - [[Weapons Passive Particles]]
 - [[Shader Effects I]]
 - [[Shader Effects II]]
+- [[Shader Effects III]]
 
 **⚔️ Combat**
 - [[Charged Attacks]]
