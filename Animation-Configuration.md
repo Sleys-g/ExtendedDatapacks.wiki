@@ -85,7 +85,7 @@ Field | Type | Description
 
 ## 🧩 Group Properties
 
-Every config group may accept additional properties depending on the animation's inheritance hierarchy. Properties are merged directly into the config JSON and do not require an additional wrapper object — this is how fields like `in_time_events` above end up applied.
+Every config group may accept additional properties depending on the animation's inheritance hierarchy. Properties are merged directly into the config JSON and do not require an additional wrapper object this is how fields like `in_time_events` above end up applied.
 
 Group | Available Properties
 -- | --
@@ -139,7 +139,7 @@ This attaches an `in_time_events` callback to the skill's own virtual animation,
 ---
 
 ## ⚠️ Notes
-- Configuration never creates an animation — the target `animation` must already exist (either real or virtual).
+- Configuration never creates an animation, the target `animation` must already exist (either real or virtual).
 - `type` must match the target animation's actual class hierarchy (Static/Action/Attack).
 - Attack Group configs can override phase-level behavior via `properties`, without needing a full Virtualization or Registry entry.
 - A common pattern is configuring a *virtual* animation created by another system (e.g. a skill's auto-virtualized animation), rather than a manually registered one.
