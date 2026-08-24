@@ -6,7 +6,7 @@ Unlike **Animation Registry**, which creates a completely new animation from an 
 
 ## ⚙️ Option A: Local Config Folder
 Use this path if you want the setup to be easily accessible/editable by servers or pack devs.
-* **Path:** `.minecraft/config/epicfight_edp/animations/virtualizate/*.json`
+* **Path:** `.minecraft/config/epicfight_edp/animations/virtualization/*.json`
 * ⚠️ **Rule:** You **MUST** explicitly declare the `mod_id` field inside the JSON when using this folder.
 
 ## 📦 Option B: In-Jar (Bundled Data-Driven)
