@@ -111,3 +111,4 @@ Properties are merged directly into the virtualization JSON and do not require a
 - Its main purpose is to let you reuse an existing animation asset under a new identity with its own properties without duplicating the physical asset.
 - Attack Group virtualizations can override phase-level behavior via `properties`, without altering the source animation's own phases.
 - Group type is determined by the real animation's class hierarchy: Static, Action, or Attack.
+- A virtual animation CANNOT be used to create skills because they do not "exist" at that moment.
