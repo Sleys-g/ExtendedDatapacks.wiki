@@ -53,7 +53,7 @@
     - [[Animation Playback Speed]]
       - [[API ‐ Extensible Playback Speed]]
     - [[Animation Process Events]]
-    - [[Animation On Time Events]]
+    - [[Animation Time Events]]
     - [[Animation Events]]
       - [[Basic Time Events]]
       - [[Data Time Events]]
