@@ -5,6 +5,9 @@
 **📦 Data**
 - [[For Data‐Driven Folders]]
 - [[Weaponry Data]]
+- [[Data Packets]]
+  - [[Write Packets]]
+  - [[Read Packets]]
 
 **🧰 Core**
 - [[Skill Datakeys & Styles]]
@@ -33,7 +36,11 @@
 - [[Simple Innate Skills]]
 - [[Holdable Innate Skills]]
 - [[Conditional Innate Skills]]
-- [[Stacks Conditional Innate Skills]]
+- [[Conditional Data Innate Skills]]
+- [[Conditional Holdable Innate Skills]]
+- [[Sequential Innate Skills]]
+- [[Per Combo Innate Skills]]
+- [[Combo Innate Skills]]
 
 **🗡️ Animation Operations**
 - [[Animation Operations]]
@@ -45,9 +52,19 @@
     - [[Animation Entity State]]
     - [[Animation Playback Speed]]
       - [[API ‐ Extensible Playback Speed]]
-    - [[Animation Time Events]]
+    - [[Animation Process Events]]
+    - [[Animation On Time Events]]
+    - [[Animation Events]]
       - [[Basic Time Events]]
+      - [[Data Time Events]]
+        - [[Write Data Time Events]]
+        - [[Read Data Time Events]]
+        - [[Read Item Data Time Events]]
+      - [[Entity Time Events]]
       - [[Gameplay Time Events]]
+      - [[Particle Time Events]]
+      - [[Summon Time Events]]
+      - [[Visual Time Events]]
       - [[Visual Time Events]]
         - [[Simple Particle Events]]
         - [[Advanced Particle Events]]
