@@ -122,6 +122,79 @@ Animation
 
 ---
 
+### Example
+
+```json
+{
+  "mod_id": "sowl",
+  "type": "attack",
+  "transition_time": 0.25,
+  "animation": "biped/skill/land_of_light",
+  "armature": "epicfight:entity/biped",
+
+  "basis_attack_speed": 0.85,
+  "cancellable_movement": true,
+
+  "on_process_events": [
+    {
+      "process": "on_begin",
+      "type": "laser_floor_world_damage",
+      "side": "both",
+      "params": {
+        "damage": 20,
+        "radius": 20,
+        "count": 30
+      }
+    }
+  ],
+
+  "phases": [
+    {
+      "antic": 0.0,
+      "pre_delay": 0.2,
+      "contact": 0.4,
+      "recovery": 0.45,
+      "hand": "main_hand",
+      "properties": {
+        "damage": 0.95
+      },
+      "colliders": [
+        {
+          "joint": "Root",
+          "collider": {
+            "array_length": 3,
+            "vertex": [2.5, 2.5, 2.5],
+            "center": [0.0, 0.0, 0.0]
+          }
+        }
+      ]
+    },
+    {
+      "antic": 0.45,
+      "pre_delay": 0.5,
+      "contact": 0.7,
+      "recovery": 1.4,
+      "hand": "main_hand",
+      "properties": {
+        "damage": 1.35
+      },
+      "colliders": [
+        {
+          "joint": "Root",
+          "collider": {
+            "array_length": 3,
+            "vertex": [2.5, 2.5, 2.5],
+            "center": [0.0, 0.0, 0.0]
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+---
+
 ## ⚠️ Process vs. Time Events
 
 Animation Process Events and Animation Time Events use different scheduling mechanisms.
