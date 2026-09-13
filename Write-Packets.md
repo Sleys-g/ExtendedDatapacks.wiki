@@ -47,9 +47,6 @@ Instruction | Effect
 -- | --
 `SET` | Overwrites the stored value with `value` (`true`/`false`).
 `TOGGLE` | Flips the stored value `true` becomes `false` and vice versa. Doesn't need a `value`.
-`AND` | Stored value = stored value AND `value`.
-`OR` | Stored value = stored value OR `value`.
-`XOR` | Stored value = stored value XOR `value`.
  
 In the example, `{ "type": "bool", ..., "instruction": "TOGGLE" }` flips `my_sword.air_slash.executed` every time the write fires — no `value` needed.
  
