@@ -508,6 +508,6 @@ Typical use cases include:
 * Weapon techniques that evolve through a combo
 * Replacing several nearly identical innate skills with one definition
 
-> - 💡 If the skill should always execute the same animation, use a [[Simple Innate Skill]].
-> - 💡 If the skill should execute animations sequentially regardless of the current combat animation, use a [[Sequential Innate Skill]].
-> - 💡 If the animation should depend on player state such as sprinting, kneeling, or being airborne, use a [[Conditional Holdable Innate Skill]].
+> - 💡 If the skill should always execute the same animation, use a [[Simple Innate Skills]].
+> - 💡 If the skill should execute animations sequentially regardless of the current combat animation, use a [[Sequential Innate Skills]].
+> - 💡 If the animation should depend on player state such as sprinting, kneeling, or being airborne, use a [[Conditional Holdable Innate Skills]].
