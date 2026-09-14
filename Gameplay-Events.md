@@ -182,4 +182,4 @@ https://github.com/user-attachments/assets/10bceb4e-dd59-4cc1-871f-5d5688498595
 ## ⚠️ Notes
 - The `laser_*` family splits along two axes: **horizontal vs. vertical** and **anchored vs. world**.
 - Every vertical variant (`laser_vertical_target_damage`, `laser_joint_vertical_damage`, `laser_vertical_damage`) reuses the exact same `params` as its horizontal counterpart, only the "shape" of the laser changes.
-- `laser_line_world_damage` and `laser_floor_world_damage` are the two world-anchored variants — neither depends on the caster having a target.
+- `laser_line_world_damage` and `laser_floor_world_damage` are the two world-anchored variants neither depends on the caster having a target.
