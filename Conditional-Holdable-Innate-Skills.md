@@ -213,6 +213,6 @@ The resulting behavior can be represented as:
                     Normal Attack
 ```
 
-> - 💡 For a holdable skill with only one release animation, use a [[Holdable Innate Skill]].
-> - 💡 For a skill that immediately executes a single animation without charging, use a [[Simple Innate Skill]].
-> - 💡 For a skill that selects its animation based on stored Data Packets rather than physical state, use a [[Conditional Data Innate Skill]].
+> - 💡 For a holdable skill with only one release animation, use a [[Holdable Innate Skills]].
+> - 💡 For a skill that immediately executes a single animation without charging, use a [[Simple Innate Skills]].
+> - 💡 For a skill that selects its animation based on stored Data Packets rather than physical state, use a [[Conditional Data Innate Skills]].
