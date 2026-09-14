@@ -61,7 +61,6 @@
         - [[Read Data Time Events]]
         - [[Read Item Data Time Events]]
       - [[Entity Time Events]]
-      - [[Gameplay Time Events]]
       - [[Particle Time Events]]
       - [[Summon Time Events]]
       - [[Visual Time Events]]
