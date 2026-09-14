@@ -68,7 +68,31 @@ https://github.com/user-attachments/assets/d483b1cc-97de-4fe8-ab4a-2871d4088646
  
 Vertical parallel of `laser_target_damage`, same params (`damage`). Instead of a horizontal beam to the target, a laser rises from the ground to the sky when a target exists.
  
+Field | Type | Description
+-- | -- | --
+`damage` | Number | Damage dealt by the laser.
+ 
+```json
+"on_process_events": [
+  {
+    "process": "on_begin",
+    "type": "laser_vertical_target_damage",
+    "side": "both",
+    "params": {
+      "damage": 15
+    }
+  }
+]
+```
+
 ---
+
+## 🎥 In-Game Showcase
+
+https://github.com/user-attachments/assets/d6d55404-53ee-4917-a941-b2b9cb31d57b
+
+---
+
  
 ## Laser Joint Target Damage — `laser_joint_target_damage`
  
@@ -103,17 +127,6 @@ https://github.com/user-attachments/assets/5e68932d-f3a7-4407-bc1c-c71ecc660363
 
 ---
  
-## Laser Joint Vertical Damage — `laser_joint_vertical_damage`
- 
-Vertical parallel of `laser_joint_target_damage`, same params (`damage`, `joint`, `pose_time`). Instead of a horizontal beam from the joint, a laser rises from the ground to the sky.
- 
----
- 
-## Laser Vertical Damage — `laser_vertical_damage`
- 
-Vertical parallel of `laser_target_damage`, same params (`damage`). Rises from the ground to the sky rather than beaming horizontally.
- 
----
  
 ## Laser Line World Damage — `laser_line_world_damage`
  
@@ -176,10 +189,3 @@ Field | Type | Description
 ## 🎥 In-Game Showcase 
 
 https://github.com/user-attachments/assets/10bceb4e-dd59-4cc1-871f-5d5688498595
-
----
- 
-## ⚠️ Notes
-- The `laser_*` family splits along two axes: **horizontal vs. vertical** and **anchored vs. world**.
-- Every vertical variant (`laser_vertical_target_damage`, `laser_joint_vertical_damage`, `laser_vertical_damage`) reuses the exact same `params` as its horizontal counterpart, only the "shape" of the laser changes.
-- `laser_line_world_damage` and `laser_floor_world_damage` are the two world-anchored variants neither depends on the caster having a target.
