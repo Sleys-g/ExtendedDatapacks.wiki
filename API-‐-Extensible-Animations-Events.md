@@ -1,4 +1,4 @@
-The Animation Time Event system is fully extensible.
+The Animation Event system is fully extensible.
 
 Third-party mods may register custom animation events, allowing animations to execute arbitrary logic at specific moments during playback.
 
