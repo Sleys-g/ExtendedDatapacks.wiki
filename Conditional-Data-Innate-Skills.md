@@ -8,6 +8,22 @@ This allows a single innate skill to provide different behaviors depending on da
 
 ---
 
+## 📁 File Locations & Loading Methods
+
+Depending on whether you want users to be able to modify categories locally or bundle them inside your mod, choose one of the following paths:
+
+## ⚙️ Option A: Local Config Folder
+Use this path if you want the setup to be easily accessible/editable by servers or pack devs.
+* **Path:** `.minecraft/config/epicfight_edp/innate_skill_builder/data_conditional_innate_skill/*.json`
+* ⚠️ **Rule:** You **MUST** explicitly declare the `modid` field inside the JSON when using this folder.
+
+## 📦 Option B: In-Jar (Bundled Data-Driven)
+Use this path to ship categories natively pre-configured inside your mod jar file or data-driven setup.
+* **Path:** `data_driven/<your_modid>/innate_skill_builder/data_conditional_innate_skill/*.json`
+* 💡 **Rule:** The `modid` field can be safely omitted inside the JSON because the directory's namespace acts as the fallback signer automatically.
+
+---
+
 ## 📚 Skill Parameters
 
 Field | Description
