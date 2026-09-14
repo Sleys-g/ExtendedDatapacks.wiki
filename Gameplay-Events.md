@@ -42,6 +42,10 @@ Fires a laser from the caster's center to its current target, dealing damage.
 Field | Type | Description
 -- | -- | --
 `damage` | Number | Damage dealt by the laser.
+`caster_lateral` | Double (Optional) | (+) Left-Right (-) offset.
+`caster_vertical` | Number (Optional) | (+) Up-Down (-) movement offset.
+`caster_avance` | Number (Optional) | (+) Forward-Backward (-) offset.
+
  
 ```json
 "on_process_events": [
@@ -103,6 +107,9 @@ Field | Type | Description
 `damage` | Number | Damage dealt by the laser.
 `joint` | String | The armature joint the laser originates from.
 `pose_time` | Float | Pose timing used to position the joint when the laser fires.
+`caster_lateral` | Double (Optional) | (+) Left-Right (-) offset.
+`caster_vertical` | Number (Optional) | (+) Up-Down (-) movement offset.
+`caster_avance` | Number (Optional) | (+) Forward-Backward (-) offset.
  
 ```json
 "on_process_events": [
@@ -136,7 +143,13 @@ Field | Type | Description
 -- | -- | --
 `damage` | Number | Damage dealt by the laser.
 `range` | Number | How far the line extends from the caster.
- 
+`origin_lateral` | Double (Optional) | (+) Left-Right (-) offset.
+`origin_vertical` | Number (Optional) | (+) Up-Down (-) movement offset.
+`origin_avance` | Number (Optional) | (+) Forward-Backward (-) offset.
+`end_lateral` | Double (Optional) | (+) Left-Right (-) offset.
+`end_vertical` | Number (Optional) | (+) Up-Down (-) movement offset.
+`end_avance` | Number (Optional) | (+) Forward-Backward (-) offset. 
+
 ```json
 "on_process_events": [
   {
