@@ -66,7 +66,7 @@
       - [[Visual Events]]
         - [[Simple Particle Events]]
         - [[Advanced Particle Events]]
-      - [[API ‐ Extensible Time Events]]
+      - [[API ‐ Extensible Animations Events]]
   - [[Animation Action Properties]]
     - [[Animation Coord Provider]]
   - [[Animation Attack Properties]]
