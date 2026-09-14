@@ -13,7 +13,34 @@ Like every animation event, each entry is wrapped in the same generic shape (`ty
 
 Field | Type | Description
 -- | -- | --
-`position` | Vec3 (x, y, z) | Offset to move the entity by, applied through its own movement handling not a hard teleport.
+`lateral` | Double | (+) Left-Right (-) movement.
+`vertical` | Double | (+) Up-Down (-) movement.
+`avance` | Double | (+) Forward-Backward (-) movement.
+
+---
+
+### 📄 Example - Translate 
+
+```json
+"in_time_events": [
+  {
+    "type": "translate",
+    "side": "client",
+    "start": 0.15,
+    "params": {
+      "lateral": 0,
+      "vertical": 0,
+      "avance": 2
+    }
+  }
+]
+```
+
+---
+
+## 🎥 In-Game Showcase
+
+https://github.com/user-attachments/assets/25c69605-4141-4c9b-972a-6cd892bbe055
 
 ---
 
@@ -38,6 +65,28 @@ Mode | Behavior
 > ⚠️ Every `TARGET*` mode silently does nothing if the caster has no current target.
 
 > 💡 For more advanced functions and caster coord control, refer to [[Animation Coord Provider]]; note that this feature belongs to the action animation group.
+
+### 📄 Example - Teleport TARGET_FRONT
+
+```json
+"in_time_events": [
+  {
+    "type": "teleport",
+    "side": "server",
+    "start": 0.15,
+    "params": {
+      "offset": [0, 0, 0],
+      "mode": "target_front"
+    }
+  }
+]
+```
+
+---
+
+## 🎥 In-Game Showcase
+
+https://github.com/user-attachments/assets/5ffdc20f-d9fd-4792-9504-8cc4f8aee2f5
 
 ---
 
