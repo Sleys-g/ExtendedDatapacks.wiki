@@ -4,6 +4,7 @@ Like every animation event, each entry is wrapped in the same generic shape (`ty
 
 > 💡 Every event listed here also has a **required side** the side it's actually meant to run on. Declaring a mismatched `side` in the wrapper means the event is skipped.
 
+> ⚠️ **Some information applies only to versions that have not yet been released!**
 ---
 
 ## Translate — `translate`
@@ -105,31 +106,24 @@ https://github.com/user-attachments/assets/88fb17c1-d561-4c47-ba18-b75b812d9bda
 
 ---
 
-## Entity Pairing — `entity_pairing`
+---
+
+## Adrenaline Pair — `adrenaline_pair`
 
 **Required side:** `server`
 
-A generic paired-cue sender — dispatches one of several pre-defined visual/audio cues to every player tracking the entity, without needing a dedicated event class per cue.
+No parameters.
 
-Field | Type | Description
--- | -- | --
-`types` | String | Which cue to send. One of: `ADRENALINE_ACTIVATED`, `BONEBREAKER_BEGIN`, `BONEBREAKER_MAX_STACK`, `BONEBREAKER_CLEAR`, `STAMINA_PILLAGER_BODY_ASHES`, `TECHNICIAN_ACTIVATED`, `VENGEANCE_OVERLAY`, `VENGEANCE_TARGET_CANCEL`.
-
----
-
-### 📄 Example — ADRENALINE_ACTIVATED
+### 📄 Example
 
 ```json
-  "in_time_events": [
-    {
-      "type": "entity_pairing",
-      "side": "server",
-      "start": 0.15,
-      "params": {
-        "types": "adrenaline_activated"
-      }
-    }
-  ]
+"in_time_events": [
+  {
+    "type": "adrenaline_pair",
+    "side": "server",
+    "start": 0.15
+  }
+]
 ```
 
 ---
@@ -137,6 +131,86 @@ Field | Type | Description
 ## 🎥 In-Game Showcase
 
 https://github.com/user-attachments/assets/d907dcb2-9e55-4995-a62c-f9ea327815a5
+
+---
+
+## Entity Pairing — `entity_pairing`
+
+**Required side:** `server`
+
+A generic paired-cue sender dispatches one of several pre-defined visual/audio cues to every player tracking the entity, without needing a dedicated event class per cue.
+
+Field | Type | Description
+-- | -- | --
+`types` | String | Which cue to send. One of: `BONE_BREAKER_BEGIN`, `BONE_BREAKER_MAX_STACK`, `BONE_BREAKER_CLEAR`, `VENGEANCE_OVERLAY`, `VENGEANCE_TARGET_CANCEL`.
+
+### 📄 Example Bone Breaker
+
+```json
+"in_time_events": [
+  {
+    "type": "entity_pairing",
+    "side": "server",
+    "start": 0.15,
+    "params": {
+      "types": "bone_breaker_begin"
+    }
+  },
+  {
+    "type": "entity_pairing",
+    "side": "server",
+    "start": 0.35,
+    "params": {
+      "types": "bone_breaker_max_stack"
+    }
+  },
+  {
+    "type": "entity_pairing",
+    "side": "server",
+    "start": 1.0,
+    "params": {
+      "types": "bone_breaker_clear"
+    }
+  }
+]
+```
+
+---
+
+## 🎥 In-Game Showcase
+
+https://github.com/user-attachments/assets/1752f1d4-ed74-4fd0-8fbb-89228eb9929a
+
+---
+
+### 📄 Example Vengeance Overlay
+
+```json
+"in_time_events": [
+  {
+    "type": "entity_pairing",
+    "side": "server",
+    "start": 0.15,
+    "params": {
+      "types": "vengeance_overlay"
+    }
+  },
+  {
+    "type": "entity_pairing",
+    "side": "server",
+    "start": 1.0,
+    "params": {
+      "types": "vengeance_clear"
+    }
+  }
+]
+```
+
+---
+
+## 🎥 In-Game Showcase
+
+https://github.com/user-attachments/assets/67627fc6-be9a-4f9d-861e-8ed8d8942be9
 
 ---
 
