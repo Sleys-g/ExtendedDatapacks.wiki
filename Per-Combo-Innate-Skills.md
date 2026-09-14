@@ -492,22 +492,3 @@ means:
 > If the current animation is `uchigatana_auto2`, execute `rushing_tempo2`.
 
 The mapping is evaluated at the moment the innate skill is activated.
-
----
-
-# 💡 When to Use Per Combo Innate Skills
-
-Per Combo Innate Skills are useful when the same ability should behave differently depending on the current position in a combat sequence.
-
-Typical use cases include:
-
-* Combo-specific special attacks
-* Progressive attacks
-* Different skill animations for each auto attack
-* Combo finishers
-* Weapon techniques that evolve through a combo
-* Replacing several nearly identical innate skills with one definition
-
-> - 💡 If the skill should always execute the same animation, use a [[Simple Innate Skills]].
-> - 💡 If the skill should execute animations sequentially regardless of the current combat animation, use a [[Sequential Innate Skills]].
-> - 💡 If the animation should depend on player state such as sprinting, kneeling, or being airborne, use a [[Conditional Holdable Innate Skills]].
