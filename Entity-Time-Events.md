@@ -117,6 +117,29 @@ Field | Type | Description
 
 ---
 
+### 📄 Example — ADRENALINE_ACTIVATED
+
+```json
+  "in_time_events": [
+    {
+      "type": "entity_pairing",
+      "side": "server",
+      "start": 0.15,
+      "params": {
+        "types": "adrenaline_activated"
+      }
+    }
+  ]
+```
+
+---
+
+## 🎥 In-Game Showcase
+
+https://github.com/user-attachments/assets/d907dcb2-9e55-4995-a62c-f9ea327815a5
+
+---
+
 ## ⚠️ Notes
 - `type` is the only field that identifies which event runs `side` decides where, and `params` is unique to each event.
 - `flash_white_pair`, `scape_emergence_pair`, and `entity_pairing` all work the same way under the hood: they send a packet to every player currently tracking the entity, they just carry different payloads.
