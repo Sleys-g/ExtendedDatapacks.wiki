@@ -4,7 +4,6 @@ Like every animation event, each entry is wrapped in the same generic shape (`ty
 
 > 💡 Every event listed here also has a **required side** the side it's actually meant to run on. Declaring a mismatched `side` in the wrapper means the event is skipped.
 
-> ⚠️ **Some information applies only to versions that have not yet been released!**
 ---
 
 ## Translate — `translate`
