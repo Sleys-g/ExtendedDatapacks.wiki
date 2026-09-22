@@ -66,6 +66,8 @@
         - [[Advanced Particle Events]]
       - [[Summon Events]]
       - [[Visual Events]]
+      - [[Game Events]]
+      - [[Taskable Gameplay Events]]
       - [[API ‐ Extensible Animations Events]]
   - [[Animation Action Properties]]
     - [[Animation Coord Provider]]
@@ -73,6 +75,8 @@
     - [[Animation Attack Phases]]
     - [[Animation Attack Phase Properties]]
     - [[Animation Joint Colliders]]
+  - [[API - Extensible Accessors]]
+  - [[API - Extensible Armature]]
 
 **⚙️ Third-Party**
 - [[Combat Evolution]]
