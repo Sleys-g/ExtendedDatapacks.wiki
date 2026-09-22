@@ -31,7 +31,7 @@ IAnimationEventParams
    Animation Timeline
 ```
 
-> The registry serializes event types using [[DFU](https://github.com/Mojang/DataFixerUpper)](https://github.com/Mojang/DataFixerUpper) (`Codec`), while event parameters are decoded through the `MapCodec` supplied by each registered type.
+> The registry serializes event types using [DFU](https://github.com/Mojang/DataFixerUpper) (`Codec`), while event parameters are decoded through the `MapCodec` supplied by each registered type.
 
 ---
 
