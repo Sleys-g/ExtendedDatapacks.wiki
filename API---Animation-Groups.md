@@ -637,4 +637,3 @@ Conceptually:
 * A more specialized animation group can expose properties belonging to its inherited animation types.
 * Configuration definitions modify an existing animation.
 * Virtualization definitions establish a virtual representation of an existing animation.
-* Unlike Animation Accessors, Animation Groups do not construct a `DynamicAnimation` instance.
