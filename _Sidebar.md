@@ -76,6 +76,7 @@
     - [[Animation Attack Phase Properties]]
     - [[Animation Joint Colliders]]
   - [[API - Extensible Accessors]]
+  - [[API - Animation Groups]]
   - [[API - Extensible Armature]]
 
 **⚙️ Third-Party**
