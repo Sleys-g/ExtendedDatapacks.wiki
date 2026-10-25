@@ -113,7 +113,7 @@ Distorts the screen as if a heavy object fell into water, propagating a radial w
 
 ---
 
-Wave Distortion
+## Wave Distortion
 Supported in: Skill (Hold), Style (Hold), Animation (Oneshot)
 
 Parameters:
@@ -155,7 +155,7 @@ Generates subtle heat-wave ripples propagating across the view.
 
 ---
 
-## 12. Color Grade
+## Color Grade
 Supported in: Skill (Hold), Style (Hold), Animation (Oneshot)
 
 Parameters:
